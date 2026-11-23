@@ -165,6 +165,15 @@
         "u-s-immigration-and-customs-enforcement",
         "executive-office-for-immigration-review"
       ]
+    },
+    {
+      "kind": "federal_register",
+      "agencies": [
+        "employment-and-training-administration",
+        "state-department",
+        "homeland-security-department"
+      ],
+      "keep": "\\bperm\\b|labor certification|foreign workers|h-1b|h-2a|h-2b|prevailing wage|immigra|\\bvisas?\\b|consular|refugee|asylum|parole|travel authori|temporary protected|naturaliz|green card|permanent resident|e-verify|passport|employment authori|uscis"
     }
   ],
   "newsroom_skip": "indict|charged|arrest|sentenc|plead|guilty|convict|smuggl|denaturaliz|strip .*citizenship|revoke .*citizenship|takedown|fraud (ring|scheme|conspiracy)|rapist|gang member|terrorist|plays (key|critical|pivotal) role|assists? federal|identity checks lead|vetting efforts lead|voter fraud|illegally voting|foreign government employees|diplomat|field office in|opens new|diversity (immigrant )?visa program hold|h-2b cap|h-2b visas|inflation adjustment",

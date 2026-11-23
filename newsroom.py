@@ -99,8 +99,17 @@ def dhs(days=DAYS, keep=None, page=None):
     return out
 
 
-def federal_register(agencies, days=DAYS):
-    """Rules, proposed rules and real notices from these agencies."""
+def federal_register(agencies, days=DAYS, keep=None):
+    """Rules, proposed rules and real notices from these agencies.
+
+    `keep`, like the DHS source's, is a regex a title must match. The State
+    Department, the Labor Department's ETA and DHS headquarters publish
+    mostly sanctions, unemployment insurance, Coast Guard safety zones and
+    flood maps; over 2026-10-09..11-23 they published 168 documents, and the
+    PERM proposal and the CNMI travel-authorization suspension were the
+    immigration ones. Without a filter they would bury the USCIS items.
+    """
+    keep_re = re.compile(keep, re.I) if keep else None
     q = [("per_page", "100"), ("order", "newest"),
          ("conditions[publication_date][gte]",
           (date.today() - timedelta(days=days)).isoformat())]
@@ -115,6 +124,8 @@ def federal_register(agencies, days=DAYS):
     out = []
     for d in data.get("results") or []:
         if _FR_NOISE.search(d.get("title") or ""):
+            continue
+        if keep_re and not keep_re.search(d.get("title") or ""):
             continue
         out.append({"title": f"{d.get('type', '')}: {d['title']}",
                     "url": d["html_url"], "date": d["publication_date"],
@@ -142,7 +153,7 @@ def items(acct):
             elif src["kind"] == "dhs":
                 rows = dhs(keep=src.get("keep"))
             elif src["kind"] == "federal_register":
-                rows = federal_register(src["agencies"])
+                rows = federal_register(src["agencies"], keep=src.get("keep"))
             elif src["kind"] == "rss":
                 rows = rss(src["url"])
             else:
