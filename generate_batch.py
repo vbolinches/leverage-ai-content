@@ -980,6 +980,20 @@ _CONTINUES = re.compile(
     r"extensi[oó]n|pr[oó]rroga|sigue[n]? vigente|mantiene[n]?|no termina", re.I)
 
 
+def _when(year, mon, day, today):
+    """The date a text means. With no year, the nearest one: "antes del 19 de
+    enero" written on 2026-11-24 meant January 2027 (the PERM comment period),
+    and reading it as January 2026 made validate() strip the post's only
+    action and then reject it (batch-2026-11-25.log). A date up to six months
+    back stays in this year, so last week's closed window is still caught."""
+    if year:
+        return date(int(year), mon, day)
+    when = date(today.year, mon, day)
+    if when < today - timedelta(days=183):
+        when = date(today.year + 1, mon, day)
+    return when
+
+
 def _past_deadline(text):
     """The date, if a topic is ABOUT a deadline and every date it names has
     passed. "TPS expiration date: September 9, 2026" reached the writer on the
@@ -999,15 +1013,15 @@ def _past_deadline(text):
     for m in re.finditer(r"\b([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})(?:,?\s+(\d{4}))?", text):
         mon = _MONTH_EN.get(m.group(1).lower())
         if mon:
-            found.append((int(m.group(3) or today.year), mon, int(m.group(2))))
+            found.append((m.group(3), mon, int(m.group(2))))
     for m in re.finditer(r"\b(\d{1,2})\s+de\s+([a-záéíóú]+)(?:\s+de\s+(\d{4}))?", text, re.I):
         mon = _MONTHS.get(m.group(2)[:3].lower())
         if mon:
-            found.append((int(m.group(3) or today.year), mon, int(m.group(1))))
+            found.append((m.group(3), mon, int(m.group(1))))
     dates = []
     for y, mo, d in found:
         try:
-            dates.append(date(y, mo, d))
+            dates.append(_when(y, mo, d, today))
         except ValueError:
             pass
     if dates and max(dates) < today:
@@ -1785,9 +1799,12 @@ def write_post(brief, slug_prefix, series_no):
     # eighteen characters over budget with rounds still on the table. The
     # calls are free and local; a gap in the queue is not.
     rounds = 5
+    seen = set()
     for rnd in range(rounds):
         if not errs:
             break
+        again = [e for e in errs if e in seen]
+        seen |= set(errs)
         print(f"  {slug_prefix}: {len(errs)} rule(s) broken — "
               f"fix {rnd + 1}/{rounds}")
         # Which rule, not just how many: three runs (Nov 19-21) lost posts to
@@ -1814,6 +1831,7 @@ def write_post(brief, slug_prefix, series_no):
                         "exceeded, cut words, never a slide. If the slide "
                         "count is wrong, add the missing slides from the arc "
                         "rather than padding the ones you have.\n\n"
+                        + _repeat_note(again, sentences)
                         + _slide_plan()},
                 ],
             )
@@ -1872,6 +1890,18 @@ def write_post(brief, slug_prefix, series_no):
                 print(f"  {slug_prefix}: settled the recap {len(errs)} -> "
                       f"{len(after)} rule(s)")
                 best, errs = settled, after
+
+    if errs:
+        import copy
+        for sub in _settle_cover_sub(best):
+            settled = copy.deepcopy(best)
+            settled["slides"][0]["sub"] = sub
+            after = validate(settled)
+            if len(after) < len(errs):
+                print(f"  {slug_prefix}: settled the cover sub {len(errs)} -> "
+                      f"{len(after)} rule(s)")
+                best, errs = settled, after
+                break
 
     _respace(best)
     best, unclear = _clarity_pass(best, ask, brief, slug_prefix, cleared=cleared)
@@ -2630,7 +2660,7 @@ def _reader_safety(post, today=None):
         if not mon:
             continue
         try:
-            when = date(int(m.group(3) or today.year), mon, int(m.group(1)))
+            when = _when(m.group(3), mon, int(m.group(1)), today)
         except ValueError:
             continue
         if when < today + timedelta(days=7):
@@ -2649,7 +2679,7 @@ def _reader_safety(post, today=None):
         if not (day and mon):
             continue
         try:
-            when = date(int(m.group(6) or today.year), mon, int(day))
+            when = _when(m.group(6), mon, int(day), today)
         except ValueError:
             continue
         if when < today:
@@ -2929,6 +2959,61 @@ def _settle_recap(post):
             sl["items"] = out
             changed = True
     return changed
+
+
+def _repeat_note(again, sentences):
+    """Spelled out when a problem survives a fix. On 2026-11-25 the cover sub
+    'para el programa PERM' came back word for word after two fixes."""
+    if not again:
+        return ""
+    note = ("These came back unchanged after your last fix, so change those "
+            "exact words this time:\n" + "\n".join(f"  - {e}" for e in again)
+            + "\n")
+    if sentences and any("the sub '" in e and "fragment" in e for e in again):
+        note += ("A sub is at least five words with a verb. Short words "
+                 "(under six letters) are always allowed; longer ones must "
+                 "come from this sentence, which you may reuse or cut to "
+                 f"{_LIM['sub']} characters: {sentences[0]}\n")
+    return note + "\n"
+
+
+_VERBISH = re.compile(
+    r"^(?:\w+(?:ó|ió|aron|ieron)|es|son|fue|fueron|será|serán|puede|pueden|"
+    r"debe|deben|tiene|tienen|propone|proponen|permite|permiten|cambia|"
+    r"cambian|amplía|elimina|exige|exigen|abre|cierra|termina|extiende|"
+    r"anuncia|anunció|publica|publicó)$", re.I)
+
+
+def _settle_cover_sub(post):
+    """A cover sub the rewrites could not mend (batch-2026-11-25.log: 'para
+    el programa PERM', flagged as a fragment in fix 4 and fix 5 and the post
+    rejected with both fact checks passed). Try complete sentences already
+    written for this post: the explanation's first sentence, which is the
+    cover's own vocabulary, then the hook candidates' subs. The first that
+    validate() likes better is kept by the caller. Returns the candidates."""
+    cover = (post.get("slides") or [{}])[0]
+    sub = hooks.flatten(cover.get("sub"))
+    if not sub or len(sub.split()) >= 5:
+        return []
+    sents = post.get("_sentences") or []
+    cands = [sents[0]] if sents else []
+    if sents and len(sents[0]) > _LIM["sub"]:
+        # Too long whole (the PERM sentence was 94 characters): the same
+        # sentence from its verb on, the subject dropped as Spanish allows.
+        # "Presentó la regla propuesta para el programa PERM."
+        words = sents[0].split()
+        for i, w in enumerate(words[1:], 1):
+            if _VERBISH.search(w):
+                rest = " ".join(words[i:])
+                cands.append(rest[0].upper() + rest[1:])
+                break
+    cands += [hooks.flatten(c.get("sub")) for c in post.get("hook_candidates") or []]
+    out = []
+    for c in cands:
+        c = " ".join((c or "").split())
+        if len(c.split()) >= 5 and len(c) <= _LIM["sub"] and c != sub and c not in out:
+            out.append(c)
+    return out
 
 
 def _clip_line(text, n=160):
