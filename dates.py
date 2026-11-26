@@ -17,6 +17,7 @@ parse_published() accepts the forms official sources actually print:
     20 de octubre de 2026 / 20 oct. 2026   Spanish
     10/20/2026 / 2026/10/20                numeric, only when unambiguous
     September 2026 / septiembre de 2026    month and year (Visa Bulletin)
+    5 days ago / hace 3 días / yesterday   as a search result prints it
 
 A month-only date counts as the 1st of that month. A numeric date such as
 05/06/2026 that reads as a real date both month-first and day-first is
@@ -25,7 +26,7 @@ refused rather than guessed: a wrong guess can move a story six months.
 No third-party imports: the batch runs on a bare Python install.
 """
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 
 # Full month names, English and Spanish ("setiembre" is the Southern Cone
 # spelling). A word counts as a month when it is one of these or a prefix of
@@ -76,11 +77,43 @@ def _make(y, m, d):
         return None
 
 
-def parse_published(raw):
+# How long ago, as a search result prints it: "5 days ago", "hace 3 días".
+# On 2026-11-26 the Lebanon TPS brief carried the date its search result
+# showed, "5 days ago", and was dropped as unreadable. Read against the day
+# the batch runs, which is the day the search ran. Months and years are too
+# coarse to place a story and stay unreadable.
+_UNITS = {"minute": 0, "minuto": 0, "hour": 0, "hora": 0, "day": 1, "día": 1,
+          "dia": 1, "week": 7, "semana": 7}
+_AGO = re.compile(r"^(?:(\d{1,3}|an?|one|un|una)\s+([a-zí]+?)s?\s+ago|"
+                  r"hace\s+(\d{1,3}|un|una)\s+([a-zí]+?)s?)$", re.I)
+_DAY_WORDS = {"today": 0, "hoy": 0, "yesterday": 1, "ayer": 1}
+
+
+def _ago(s, today):
+    word = s.lower()
+    if word in _DAY_WORDS:
+        return today - timedelta(days=_DAY_WORDS[word])
+    m = _AGO.match(s)
+    if not m:
+        return None
+    n, unit = (m.group(1), m.group(2)) if m.group(1) else (m.group(3), m.group(4))
+    n = 1 if n.lower() in ("a", "an", "one", "un", "una") else int(n)
+    unit = unit.lower()
+    if unit.endswith("e") and unit[:-1] in _UNITS:      # "horas" -> "hora"
+        unit = unit[:-1]
+    if unit not in _UNITS:
+        return None
+    return today - timedelta(days=n * _UNITS[unit])
+
+
+def parse_published(raw, today=None):
     """The date in `raw`, or None if it cannot be read with confidence."""
     if not raw or not isinstance(raw, str):
         return None
     s = " ".join(raw.strip().split())
+    when = _ago(s.rstrip("."), today or date.today())
+    if when:
+        return when
     # Labels the model sometimes keeps from the page.
     s = re.sub(r"^(?:published|posted|updated|release date|date|fecha|"
                r"publicado(?: el)?|actualizado(?: el)?)\s*[:\-]?\s*", "", s,
