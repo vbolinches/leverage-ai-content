@@ -1937,9 +1937,12 @@
         "accounts/leverageai/queue/post120-gemini-computer-use-mac/slide05.png"
       ],
       "caption": "Open the Gemini app for Mac. Go to Settings > Permissions and allow screen access. In the chat, type:\n\nLog the last five client emails into my Notion CRM, mark them as followed up, and draft a short reply for each.\n\nWatch it navigate, pause if it misses a field, and approve the final action. It handles the clicking; you handle the strategy. Available for personal Google AI Plus, Pro, and Ultra accounts in the U.S. right now. Save this for later. Follow @leverageai.daily — one AI workflow a day for people who run their own business.\n\n#aiworkflow #macproductivity #solopreneur #freelancetools #automation #gemini #smallbusinessai #adminhelp #clickless #timemanagement",
-      "status": "queued",
+      "status": "published",
       "format": "reel",
-      "video": "accounts/leverageai/queue/post120-gemini-computer-use-mac/reel.mp4"
+      "video": "accounts/leverageai/queue/post120-gemini-computer-use-mac/reel.mp4",
+      "published_media_id": "18290858839294802",
+      "published_on": "2026-11-28",
+      "threads_posted": true
     },
     {
       "id": "post121-gemini-tasks-duplex-calls",
