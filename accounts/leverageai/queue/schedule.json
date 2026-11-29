@@ -1955,9 +1955,12 @@
         "accounts/leverageai/queue/post121-gemini-tasks-duplex-calls/slide05.png"
       ],
       "caption": "Open the Gemini app on your phone. Tap the toggle to switch from Chat to Task mode. This activates the new Duplex voice feature.\n\nYou can use it to schedule appointments, analyze utility bills, and purchase items through integrated services. The free update is available in the United States, Japan, Korea, Canada, Australia, and India.\n\nSave this for later when you need to handle errands without the phone.\n\nFollow @leverageai.daily — one AI workflow a day for people who run their own business.\n\n#soleproprietor #freelancetools #aiworkflow #timeaudit #businessautomation #solopreneurlife #clientmanagement #adminhacks #digitalconsultant #smallbusinessowner",
-      "status": "queued",
+      "status": "published",
       "format": "reel",
-      "video": "accounts/leverageai/queue/post121-gemini-tasks-duplex-calls/reel.mp4"
+      "video": "accounts/leverageai/queue/post121-gemini-tasks-duplex-calls/reel.mp4",
+      "published_media_id": "18138146464665988",
+      "published_on": "2026-11-29",
+      "threads_posted": true
     },
     {
       "id": "post122-process-spreadsheets-pdf-with-gemini-4-neon",
