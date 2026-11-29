@@ -1,0 +1,76 @@
+{
+  "slug": "post106-boletin-visas-diciembre-casi-igual",
+  "hook_candidates": [
+    {
+      "headline": "Diciembre: el boletín casi no se movió.",
+      "sub": "Lo dice el Boletín de Visas de diciembre de 2026."
+    },
+    {
+      "headline": "¿Por qué tu fecha no avanza?",
+      "sub": "El Boletín de Visas de diciembre de 2026 lo explica."
+    }
+  ],
+  "art": "calendar",
+  "caption": "El Boletín de Visas de diciembre de 2026 casi no movió las fechas.\n\nPara México, la tabla que USCIS usa en diciembre para pedir la Green Card desde EE.UU. (\"Dates for Filing\") sigue igual que en octubre en todas las categorías de familia. Hermanos de ciudadanos: 30 de abril de 2001, igual que hace un año. Excepción: en la tabla \"Final Action\", hijos casados de ciudadanos (F3) de México avanzaron un año, al 15 de julio de 2002.\n\nResto del mundo (columna general): esas fechas de familia avanzaron un año en noviembre y no se movieron en diciembre. En trabajo (EB-2 y EB-3), igual desde octubre.\n\nEn palabras simples: la ley limita estas Green Cards cada año: 226,000 de familia y al menos 140,000 de trabajo, con un tope del 7% por país. México tiene mucha gente esperando, por eso su fila avanza más lento.\n\nOjo: en el año, varias fechas sí avanzaron. El Departamento de Estado dice que entrega menos visas por medidas del gobierno y por eso adelantó fechas en los últimos meses.\n\nTexto oficial: \"Note that, based on immigrant visa demand, retrogression may be necessary in the upcoming months to keep issuances within annual limits.\"\nQué dice: según cuánta gente pida visas, las fechas podrían retroceder en los próximos meses para no pasar el límite del año.\nQué significa: una fecha que avanzó no está garantizada.\nQué pasa si lo ignoras: la página no dice qué pasa si lo ignoras.\n\nEnglish recap: The December 2026 Visa Bulletin barely moved. For Mexico, the family dates USCIS uses match October. In plain words: these green cards are capped yearly, so long lines move slowly, and dates may move back.\n\nFuente oficial:\nhttps://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html\nhttps://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin\n\nInformación general, no asesoría legal. Consulta a un abogado de inmigración para tu caso.\nSigue a @inmigraforma para noticias de inmigración de EE.UU. explicadas en español.\n\n#visabulletin #boletindevisas #greencard #inmigracion #mexico #residenciapermanente #uscis #familia #eeuu #inmigrantes",
+  "slides": [
+    {
+      "kind": "cover",
+      "eyebrow": "NOTICIA 106",
+      "headline": [
+        {
+          "t": "Diciembre: el boletín "
+        },
+        {
+          "t": "casi no se movió.",
+          "c": "blue"
+        }
+      ],
+      "sub": "Lo dice el Boletín de Visas de diciembre de 2026.",
+      "footer_right": "SWIPE →"
+    },
+    {
+      "kind": "step",
+      "eyebrow": "EN PALABRAS SIMPLES",
+      "headline": "Hay más gente que cupos.",
+      "body": [
+        {
+          "t": "La ley limita cada año las Green Cards de familia y trabajo. Si hay más gente que cupos, la fila avanza despacio."
+        }
+      ]
+    },
+    {
+      "kind": "step",
+      "eyebrow": "QUÉ CAMBIÓ",
+      "headline": "En diciembre casi todo quedó igual.",
+      "body": [
+        {
+          "t": "Para México, la tabla de familia que usa USCIS no cambió desde octubre. Fuentes: travel.state.gov y uscis.gov."
+        }
+      ]
+    },
+    {
+      "kind": "step",
+      "eyebrow": "¿ME AFECTA A MÍ?",
+      "headline": "México espera más que otros.",
+      "body": [
+        {
+          "t": "Cada país tiene un tope del 7% de estas visas. Para México, hermanos de ciudadanos siguen en abril de 2001."
+        }
+      ]
+    },
+    {
+      "kind": "recap",
+      "eyebrow": "QUÉ HACER",
+      "headline": "Revisa tu fecha cada mes.",
+      "items": [
+        "Lee el aviso oficial (link en la descripción).",
+        "Las fechas también pueden retroceder.",
+        "Desconfía de quien te cobre por hacerlo más rápido."
+      ],
+      "cta_title": "No es asesoría legal",
+      "cta_sub": "Sigue a @inmigraforma para noticias de inmigración de EE.UU. explicadas en español.",
+      "footer_right": "SAVE THIS ↓"
+    }
+  ],
+  "source_url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin/2027/visa-bulletin-for-december-2026.html"
+}
