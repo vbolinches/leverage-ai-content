@@ -354,6 +354,13 @@ def heartbeat(slug, result, dry_run=False):
         f.write(chr(10))
 
 
+# Nobody is at the PC at 2 AM. On 2026-11-30 the GitHub sign-in had lapsed,
+# `git push` opened Git Credential Manager's sign-in window and waited for it
+# from 04:12 to 07:47, holding up leverageai, then failed anyway. A push that
+# needs a person fails at once instead, and says what to do.
+NO_PROMPT = {"GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
+
+
 def commit_push(message, log, no_push=False):
     """Commit accounts/ only, then pull --rebase and push.
 
@@ -371,7 +378,13 @@ def commit_push(message, log, no_push=False):
         say("committed locally; push skipped (--no-push)", log)
         return True
     run(["git", "pull", "--rebase", "--autostash"], log)
-    run(["git", "push"], log)
+    try:
+        run(["git", "push"], log, env=NO_PROMPT)
+    except RuntimeError as e:
+        # The commit stays here and goes up with the next push that works.
+        raise RuntimeError(f"{e} - GitHub sign-in on this PC needs renewing: "
+                           f"run `git push` once in {REPO} and sign in; the "
+                           f"commit is kept and goes up with it") from None
     say(f"pushed: {message}", log)
     return True
 
