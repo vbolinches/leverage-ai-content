@@ -1973,9 +1973,12 @@
         "accounts/leverageai/queue/post122-process-spreadsheets-pdf-with-gemini-4-neon/slide05.png"
       ],
       "caption": "Stop copying numbers from invoices and client quotes into blank sheets. Gemini 4 Neon reads those files and outputs a clean table you can paste straight into your accounting software. It handles standard PDFs and CSV exports without manual formatting.\n\nOpen the Gemini app and select Gemini 4 Neon. Upload one messy file and paste this exact prompt:\n\"Extract all line items, dates, and amounts from this file. Output a plain text table with columns for Date, Description, and Total. Skip headers and footers. Flag any unreadable sections.\"\n\n\nThis runs on Google AI Pro or Ultra plans. The API tier costs $3 per million input tokens, making it cheap for daily admin work. \n\nSave this for later when you face a stack of unorganized files.\nFollow @leverageai.daily — one AI workflow a day for people who run their own business.\n#solexperts #freelanceadmin #smallbusinessai #clientinvoices #timeblocking #productivitytools #aiforbusiness #spreadsheettips #solopreneur #workflowautomation",
-      "status": "queued",
+      "status": "published",
       "format": "reel",
-      "video": "accounts/leverageai/queue/post122-process-spreadsheets-pdf-with-gemini-4-neon/reel.mp4"
+      "video": "accounts/leverageai/queue/post122-process-spreadsheets-pdf-with-gemini-4-neon/reel.mp4",
+      "published_media_id": "18095552918676676",
+      "published_on": "2026-12-01",
+      "threads_posted": true
     },
     {
       "id": "post123-gemini-email-automation",
