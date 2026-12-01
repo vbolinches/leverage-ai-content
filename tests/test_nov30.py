@@ -31,6 +31,8 @@ class PushNeverWaitsForAPerson(unittest.TestCase):
             return 0
 
         with mock.patch.object(rlb, "run", run), \
+                mock.patch.object(rlb, "update",
+                                  lambda log: calls.append((["update"], None))), \
                 mock.patch.object(rlb, "say", lambda *a, **k: None):
             try:
                 rlb.commit_push("generated batch", io.StringIO())
@@ -52,10 +54,10 @@ class PushNeverWaitsForAPerson(unittest.TestCase):
         self.assertIn("sign in", err)
         self.assertIn("kept", err)
 
-    def test_pull_is_unchanged(self):
+    def test_updates_before_push(self):
         calls, _ = self._commit_push(0)
-        pull = [e for c, e in calls if c[:2] == ["git", "pull"]][0]
-        self.assertIsNone(pull)
+        names = [c[0] if c[0] == "update" else " ".join(c[:2]) for c, _ in calls]
+        self.assertLess(names.index("update"), names.index("git push"))
 
 
 if __name__ == "__main__":

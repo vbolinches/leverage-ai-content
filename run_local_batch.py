@@ -25,6 +25,7 @@ from datetime import datetime, timezone
 
 import accounts
 import llm
+import queue_merge
 
 REPO = os.path.dirname(os.path.abspath(__file__))
 
@@ -262,7 +263,7 @@ def main():
         # a duplicate costs the owner's trust. --autostash so a stray local
         # edit does not block the pull in the first place.
         try:
-            run(["git", "pull", "--rebase", "--autostash"], log)
+            update(log)
         except RuntimeError as e:
             say(f"::error::could not update from origin ({e}). Refusing to "
                 f"generate against a stale queue — post numbers would collide "
@@ -361,6 +362,18 @@ def heartbeat(slug, result, dry_run=False):
 NO_PROMPT = {"GIT_TERMINAL_PROMPT": "0", "GCM_INTERACTIVE": "never"}
 
 
+def update(log):
+    """git pull --rebase --autostash that never leaves the repo half-rebased.
+
+    On 2026-12-01 the pull stopped on a queue conflict - the post this PC
+    wrote the night before (its push had failed) sat right after the post
+    GitHub had just marked published - and the repo was left mid-rebase, so
+    nothing generated and every later pull would fail too. queue_merge keeps
+    both sides of a queue conflict and undoes the update on anything else.
+    """
+    queue_merge.pull(lambda m: say(m, log))
+
+
 def commit_push(message, log, no_push=False):
     """Commit accounts/ only, then pull --rebase and push.
 
@@ -377,7 +390,7 @@ def commit_push(message, log, no_push=False):
     if no_push:
         say("committed locally; push skipped (--no-push)", log)
         return True
-    run(["git", "pull", "--rebase", "--autostash"], log)
+    update(log)
     try:
         run(["git", "push"], log, env=NO_PROMPT)
     except RuntimeError as e:
