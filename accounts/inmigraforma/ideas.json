@@ -1,6 +1,350 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "source": "rss/news.google.com",
+      "title": "ICE Arrests at USCIS Appointments: San Francisco Cases Surface - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORTl4SXZ0aWpqWTJjVUZ3RzhiNzV4d1ZrRkpiWVpyMzQxdGdlRG1Id3pQaDhGeXRWOFRxaFFEM3BvRUFKNWtSSFpIOW5NUW15bHR2ZHBYbXY3b0c3Nm0yNWs1N29ybTB5V09WNkVfOTJrNEUybVZyMTZacjNJTDlPY1Jxb3BXWldweXpzWXNyV0drNTNU?oc=5",
+      "at": "2026-12-02",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "December 2026 Visa Bulletin: Dates Hold Steady as State Department Warns of Retrogression - Ogletree",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYnNpSXdSQ1ZXVE9LcWJsMDVIbW1nQVA4X3B4VzM3TWVzLUk3dUhBU3B4bE1kTDJWX0JNWVJjaGxscmVvZXBTTndoMUFnVXRleWpyX0xmWnlvSlNTd1VMRU9TdGxwVmhIWlZFU1BLWlJ4OGNJSmdxYkh6TlRxUTdhOHpPMGlMOHVkOFRFSS1KYWVJbE9VOWxabU9uZDVtV05SOU9MYS11ZExLUDRVcnA4Rk9kSVBBUVptTnV3U1VIa25oUkxvQ2lDVzZ2cWIxRi1lc3JMZXcyMA?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "USCIS Tightens Review of Special Immigrant Juvinile (I-360) Petitions and Green Card Applications - Chugh, LLP - Attorneys & CPAs",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOURCQ2lpaktPc05SSXZZOTdOX0w3UlRUMlhDclN4NjBZSC1EeGYyOFVnbkFxOHZiNEZtX2s0alFkUWp2WE9iSEtULVVLb3lhcTRBeXVpSjB4SVJPX1JlRDEwT0hXS3pndWlXNGN2eXlOSml4MFBVcjA1SHNqVW84TjBvYzlhR3d2VmRwR05mam1xVWhOajBPLTR0UkphR1FyTV8tQm5NZWpZLTIwMGlSeDhlcHRZRk1iTG9Pamd3RQ?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Official: USCIS will reject green card applications from those who do not submit the immigration medical exam and vaccination record - El Cronista",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQYlRULTY3bzV1MHNrblFlUmVHbHprU0tkV2Z1OHB2YnVITzJsLU5jOGdYV0VwUS1IY0J0dnBkU01SUDZWR0g0S2RaWlhHQTRMbkxFMGVUOEFoVXNhbHFMTTc4VDFGMDhKVGdhYzZINFBxYTFpRmRzc2h5WmpaTTM3RGR1TmdXaUMyb3dTb2VKN0t1VEdsOXRqdDQ2YjNOSXI3U095NVptRWhnblRPRi1JbHFMSGJHSDBqXzJ1am5RQVUxRnVBWHdGNlA0ZlpHMU50TVdIaHpkMkEtb21LNWZCX0VYeDZMaVFsSENfSTlWekZPUDNMYTVnRzY0NWJUdmlNZUE?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "USCIS Office Closures: 7 SoCal Field Offices Shut Dec. 1 for Storm - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTJ1VHl3TjIwRGl4M0h1X0ZUN1pnYjh1Y1F0WFI2UFBiYXZwN1R6bjg5RHF6dkR4NGw0Tk1rUWxDMUphb0diUVlvRzJKLXFVYjl3YTVBZXFDV3hxdkZmSDFraHZlSC14WkRrek9QUGpLT1U4UnNoSm12U1dGVDJzdFZ4RXBBdw?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "EB-5 Fees Take Effect as USCIS Posts Updated G-1055 Fee Schedule - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SN2RncjM5S3NPalNRWkExb09rTHROcnZacGlTb2M2aFNjVWY2RkVlREw3ZjZxTkZESm1XaXJLTHpIT3BwQ2JSMkJCQTFCaFhjOHJWUjZNMnRqbkZSckJGTGw0YlJST1ZCN3hkdnR2RkR5bDlaWVRBLWh4TUFhYzQ?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "USCIS Guarantees Visa Availability for Immediate Relatives - www.suaralandak.co.id",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdFk3TWV1MHhVTkw2ZTRaQ21iR3N5ektUYzNCN3hSbXBmWVYwWWUtM2VMV1NhWV9VZHBVamphdGV3MlhpdnE0QVpKdEpkSEVDVVlGZmhiNGpZSURnb0VkS1JwOWp4ZDBmUldhYzZucFFkYUhGbjhaNExyOGtZd2Y1Rg?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "The $800,000 door to America is closing fast - Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWx4blRKMjFaV18tcmFScUQxSVltYWN1OGNlNE1Ucjl0YlR5Wmx2N0s1SU9fTno3ek9CYzdDeGFtaFQ2UU1MOHVUc0JWQ01EcGgxNWhxRHd1WXVZUEtKc2ZLdkpGb0tUaFhjY2d5cHBfWFBBZGZOLTFIMFRsNXBPczJra2ZqU2M2Z2ktbnJGZEM2aGhPM1RnT2JEeFNwUdIBsAFBVV95cUxObEhoNGU2ZzdtVzZkVFhmS21IWEU4NDhyQUpiZ2l2Rm1IdUo1d0JMQkRqVGZnMUNwcTd1SWxSUjFDeHpRS1JRM000SGVOeUUyM0RTY0VjcWJYeW9ZUjFlVDR2ODEyc0xxSmFtSUJjZVpGQmZDdHJsQ0FxRE5Ga0dVQnhPZXdKZWRNNklXVGE1eWZZU2lUaE9CVnV5QlFLYnhLX2Q1NGNETnFxSEZXU1JzRA?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Visa Bulletin for December 2026 - International Legal and Business Services Group",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hSGJpSVh2TXBwWHJoX2hpQWdWSE1LUGZWbmx0Qmh2R0J1RFpnMWxyYWlscTZFUmhxNk1MX2RhRnNsZERZeDdoR01kenRGUVVocHZXT3V5Z3NQVmx2QTZhR3gzOVZWUnJOZXc0Nk9EUmFqT1RHazJzM0tvTnM?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "December 2026 Visa Bulletin: Green Card Backlogs, Notable Advances, and What Lies Ahead in 2027 - Chugh, LLP - Attorneys & CPAs",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRlk2WXRPb0RvT3NhY1BjVUNqVnNzbkFycTBwZTZEeFBqNHdDX1pCT0ROd1R4Z2ZWMXVlNDM1RHRmdUtHNE9ZSVA3V0NsckFVLWh6WENrRW9KOFVoTTFxQUFhc0plVEJqQ2F4Q3UySFhCaUlsN01fUnBKeVdwa1dJbFAwcmxCd21zR2RYSjlrSXFlYkxJUlExdzRRMUR6QkkwOUU4RjdCWDBjQ2FRb181SUFBSERpbHNFaGxF?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "December 2026 Visa Bulletin: Dates Hold Steady as State Department Warns of Retrogression - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeXBiT3pxVTBNZ1VIQUk5YklQZlVQdjVlQ2FRUThMTW1PT2Z1Qi01alBVREVGMmJqVUNtVGF4SExQZ2hOQUI2MU9pa29BY0hOcVNzNGNrLWV6N1RzWlZkTWltTHFGY3pzZjZ5ZjVjQ0p1OFNpSDhjMDVOalE4TV96d0g1TGlkWFpXMmhBUWhTa1VwUmFhTGlZbzlUdE5sbFF3bUJXam1OckY5Z3JJelpQeW1CZjM5UdIBuwFBVV95cUxPLWFDQUwyeU5VS3FTeFo4LU1mSTdPSHA4djhQYW9pVm5kYWFieV9lYl95TXdKeS1scktlamdsSWZ4UFZfQ0VSWkhFLXVVSFowNEdmcHZWUks4b1lyRUZDcG9wS2N4U1ZlS2czSkg0NVhQZWxaeWJrMDhWd1VNVWxYSWVlRU82aURBRmZXVUhhV3ZIOTNyNHNaRUJDcU5tQzd2R01TTmg0cDY0dmxwTHVYbXBMVUFzVFZkczl3?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "What changed in the December 2026 visa bulletin? F2A moves a month; F3 Mexico and F4 Philippines jump a year - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZDk4TmFKSkJ3VHNTeXNGOEx1R3ppNHVKTVRwSlNvS0FKaVg3b29tSC1BVVdYN01SQ3Y5LTJzdWRRM2laTmZlaDFwQ0VrUXItX1NLM0syS0ZaWnhkOGRIT0pLa0QyeTN0WDZPeEU3SlpuYVZMNllzUjNqR2xzOHV6NlZ4TDl6UU5sRmhGSkFrUzJqTUZlNXdxMUxYMGgxWERtWnV2LWhUZDF6a2lqR2ZpamV1ejBtdW5S?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "December 2026 Visa Bulletin: Flat EB Dates & Filing Rules - IndianEagle",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOM3VISWpoelRGUW9hV212T1Y0OWhVak1RaDRJYTFHeWd4R2FrZklUVkVGa3o2SHZRcGxRNjZKUW5rVlVnR1NQX1BnNVVIUWRfOXRlMWYtT29pWjZGYTdsaFpBV1BKRjlGSWlHMjlCQkRxNVQtczk2ZmxvWWV6ZW1uNkY1RWI?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "US Visa Bulletin December 2026: Latest Green Card priority dates for India, EB-1, EB-2, EB-3 and Family based Visas - Education Times",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPaVBQNGNzaTFzV05QOEVndjh2Q2VaN0ZLWFJLb09XSXhMcDVWSUsxdENmUGs5Z3o2LUVSRC10ZUdCcjNJa3kteXVjLVVJNFpCYXNtVmlYXzJkTTcwUmJRZ1c1Yi1Xei1rWVltTkhIdWVSTUZZQWN4SHZtckVWRXdUaWF1M0hxczhlTkN2OEstU3RMWGhYVW9IV2lHbGN0d0FYM1haMVk2OVRPOURSbDlYSUdVWm1sWWdOMmFiTVFtOGhfX3lNWVF1c2o1OERidEtrampqZF95bU9WWUhwSzkxR1EzVUduVXVDZUl0aVdhWXQ0TExGcEt5Tm5CMEF2cjlKa1JZMWZCNU9wRTRZemc?oc=5",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/immigrationimpact.com",
+      "title": "Legal Groups Return to Court, Challenging Trump Administration’s Fast-Track to Deportation",
+      "url": "https://www.americanimmigrationcouncil.org/press-release/legal-groups-challenge-trump-immigration-appeals-rule/",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "United States: December 2026 Visa Bulletin – Cut-Off Dates Unchanged for Most Countries; USCIS to Honor Dates for Filing for Employment-Based Preference Categories - Fragomen",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUC1zSzRGblg4azVDbXR5bG1Gam9MdUh3WnRXM0VEajNHVUhLMDJVUVNoSGk3RU1pSHpTM2dVRXQyeFdhNjM4Uk5TZEh4c1FkMXhaZzZoMFJjVzRMWHhGOUJrODVJSk40dk8zSzA5eVFLTFBxbmdudUxzOXVwMEdEN0hwR2hfTzRhSmd4ZU1mSXYxekpMRnhHUEZMN25ISDVUS3pHLVJxX3dDNkdLcFo5WlRrTFMyU0s3OHlFWEdxUGUzeFFxRXNMejZjV0QzUkozS3g4dXY0eUJOb1k0VGhnX0FidlFvaG5WR0R3OGtUcVpHdU1aZlVhUDhONGEzSE14d2RNUDF5YmxraXJNazExZi1iU1hhNEIwQ05oRWwxRkJyV3ZK?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "USCIS confirms it: Anyone applying under this category will always have an immigrant visa available to apply for permanent residency - El Cronista",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNRHVoeUVFbEg1YWVYU0NkckM3S200ZnctOVp3YVRiZXZ3ajByZktWOHZON01DdEFNYlBZSklDRzU5bi1IM0ZBeGczWmktNEg0UFlNR3N3cEFONHU0Qm1qb0lDRmN2NnZCN1VBM1FTZE9kYmpkTTBlZXNvbllManJGRDZfOWFfUW1hQkdkMzVpSGN4S1BsakRaYmI1clNQTW9Zb0Yxb1NwQkJKVXQ5Zy1SbWpNVXg3WVB5T01nZ09TV285NGk3TG9WNmFjQXItZ3NoLWpVVGpITWg0T0dtUFRFNU5TS2E5QXpFV0FxYzlDOUJaekY5QkhZNEEyTWdZSVdCMGc?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "US government is proposing one sentence change in its visa form that will impact H-1B, L-1, O-1, TN, E, a - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxOLVVfd0MtVkVDS09mVFZacnhpQ1Vpa1JRcktuOF9OWDJIMHBUVy1XclpoSzluRHlXc1B6V2hiUDRITkN1VE03YVp0Y0w5TDNOUXIwaTdJUWJmZVBLNndZaFhCY3ZSUWIxUjNiNUllY19HeW1LWEU5c3JsLUxZWGlIR1hkVTVpZlByZ1h6NDlXYlRDd1NnMlNQYjZqZWtlQnI1TV9yd0d2UzZhcnBpdlFQaDVWejc5bzlHSEUyQzdOU09oSkFvQUdoMEVuMWtuVS1lV3lGU1RVZWJCUEFmTFhxYkRTNHhNemxVaE51dmtTNDFjX2luem5mNTlSOEwyY1pjd2ZGV3dtUmU5dEVnRzJ6V3pKQlhsX2FVUUhBanZzX2JWU1lxNnZyelQ0XzFjSGpNNDAtQ1FzeW5NNE5NTlRkOW5GLVQ3Nng4SmJfbURUM3E1Zk92V0VVQmVxTzcweUY1Y1pNNGN5VkhCaXlrcWxOd0VYSEvSAfoCQVVfeXFMTTRnUmxPZE9XUEVuVzdYNXI0aUs3bm05VUZjWS1oclItQWZwdGh2OHZwNjZaNVZLNVk5bF9lQkl1UlBFUjJjSjdCQnd0QUhSdW1Ya2dRdXVvcFluM3NIZ2p6c1pYdVMtUFBXMXBYUTBPVnh2WFdMMGRPNWNvN2tVZXExUjBIQk5HQXJzdG1NWFM2QWZoWFdaWF8zUGhPS3lCR2RBZnY0YWg0eUYxVThOeFJ0bzdpaUdjVmsybGx5WWc2cEVzRXFnd2EwbU1RVlMyVGk5NTVTZFd3ekRfU01YeGRhYTVicHBiU1lZaXJPMmFrS1JNb2ljc1pYbnV6WlhYTG5IWmpYLTF5bVVCa25KbjZvckRQOU5Md2xFNnA3Z00zSlRfQXFJMmI5WmJtTVloVWdxRElUYl9tVGs1QXdNbmdDMHlmN05wZmw2MUN2ekxRcVdQVzJCMnFPR29Mc1FYeGt3YjhoWWpoWXpsQmhjQzlIc3h5SjcyYTZB?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "United States | December 2026 Visa Bulletin: No change in Dates for Filing across EB categories - BAL Immigration Law",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPMjY1V25ReUsyeTRNSEx2WUhrR0htUHRXRXhDdkZDYVVwRjhIaGRnMGlSZTJRRkpwT2Y4VzRoeXdqdURGdEpKNHJFaTlwR1lrYURYbVZMTnlUTHFPS05MTF9BZ1Ytc0wxOUotcFFBam50TDBVaGItYzJZSnBaQUlLaExmbmhYNVJDN3l6cDVHNXRSQVZBUC1FZDBmckpBdjBJUlFmZ2xWR2sxdEl6eHlQc1pzbzJGMWFNclNiOVdMR3hlWllObGhKM3dB?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "March Visa Bulletin Shows Big Leap Forward For Chinese And Indian EB-1s - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaDRLa3Z0NmcwMEh4YU1vN0FuZjRpMmVqeDVLVEhNSE9oZXBiRVVfdlNqRzJpaEVybUtqSkxSWnRWWUdpZk9leVNHS0gtSDdWcE1nU2ZSRVl0N3ZWT0djMnNrSmItQmtlOF9DdnJhREt2MGdZYXhBOTBhcDZncEhNUGIyb2dsRWFaN1ItWWtPV3J1QkpEY0RZUXRQZEZPSnhNM2RZNktKNmhadXNpTlN2N1VGYWNKTzhHRjlNTGVkXzhtWDZoSWFDV1BSVzlsZUYweXhTSA?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "December 2026 Visa Bulletin – Lather, Rinse, Repeat - The National Law Review",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWkJNZzRvMHc1YlNhNTBPY1BRbXJJRmJURkJWRW1pVDg4Qjk5STd5V19DWlBNMllPSFZLU0kzV3l4aW5nMmEtLTkxV2tQakdKXzloeUVLcFU4R1plMWh4aDducmRTVmxzeHFGN3RENXRIdlc2eFhJQTRyblBvalh5bl9MdndlbGZLdjBKcFVTTdIBjwFBVV95cUxOWkJNZzRvMHc1YlNhNTBPY1BRbXJJRmJURkJWRW1pVDg4Qjk5STd5V19DWlBNMllPSFZLU0kzV3l4aW5nMmEtLTkxV2tQakdKXzloeUVLcFU4R1plMWh4aDducmRTVmxzeHFGN3RENXRIdlc2eFhJQTRyblBvalh5bl9MdndlbGZLdjBKcFVTTQ?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "December Visa Bulletin Keeps Green Card Filing Open for Spouses and Children of Permanent Residents - NepYork",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQY19WeG1admRVc25idUVCMXJPMzFYSHltcjZSeC13NG50WC14VFF0Zy1jRnY4VFBLZjM0bnVBczd6bjl1RS1RZ0NSZE5HeHJVbThzYzBfcHNCNlZXMkZuSmxvdGg0V0Q1M2JBTE4tYkdObWFhOHJ1YW9OanV6aUpuUjdsbWtOLW1Qck1OYUlyWDVjZzFsdTc2MmM1LU5qMGh0UmwwVFhtYVQzVlBZSEpVbWlqRmlfT1haWDlOLTJoNWlSQ1F6MHppZnVxdw?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "US Visa Bulletin December 2026: Six-month jump for Indians in sibling Green Card queue but no good news f - The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPekdJX0NaQ04xM1dRU1JWcTExRFVhOXo3Zjl5WTNkUzlrOVNlNnl2UlF5dTNTWUlpZGJIOWZpVTdDQjlmdnAwaG40SmwzWlpQandWcUsweHc3eW50NU9jMDFwS19mMTNuYWE5Umo0d0x0a3VId0F0X051LVFjZTBVanRyN1ltbTNoOWNvaDJmWWNMMVByMWtVczJmRmQ4T3E3VGtHWjhuS3BZZXE4M09wSWNMTld4VTNpWDFsXzY5U1NLWmprd0E0X2Q0WVc2bTB5ZlpfTlZBb3hBdkF1emFlTWtKZmEwcV95OEt3WkFzN0pSMUF6QmlCTWVPY1pMNU51TGdZT0NzUFRhOGdwNFBXQ0t2UjFvRFlHWHdMQWV2Y09SRDRYbWJjdTVVR1NZREJBWUU3SVZlZjhoc2F4SDAwb3JHUndVOXFZbkNOblozdjZXcldYMmpDSWpSMlJFODVaX0tJMNIB6gJBVV95cUxNZU9CNTg2RmhKYk04Wjdob09xeWV5R2Z3aFZNRlpJUW10UmhWWjhmSHdYRjVGVThITDl6ckpMdTVydWNjWWRURVBqanJNWG1VcHZhYXR2QXhxU0NKX19mUUhxeFQ5ZlIyaHJqMHVfOFByRklHOHB0WHZoanZyOVhlTkM3VDlkQjlNZ1pKZjkxaDNqaUszNmxzZVN3VkVVUU9meXFmX2ZLTWk5dklXV2ktVlFpSlA0OHFkXzVkZDMtaXM1RUVWdnFFMk55RDZOYWlYck9MaEoyZXhHMXFuWHBneWNEQ2JITmZLT19oaFJqNU5MSkNwalk4MHU1VFdlZm43MXZJX2ozenRQYm02S0pTZHR4Ml9rWGNvNVRkc1FYVnZQdEdZWkl6Q1J2YXF4bHN0MHVTSXVxWkdOTjNqdlFUdU94UXZIaGNodlRWbHFUb2JCQ0NyUWY0Z1VZMUFwcWhBZU5UUExRQ3U5dw?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "US Visa Bulletin December 2026: Relief for Indians in green card queues - Business Standard",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ3ZUUVhjNXByNVRUWmpUV1ZhaUVaZnVoaWJTSGJ3OTJPRVFpRXhRb0VnQW1lTnNYM2FqWElhQWEzR2lWV2FqbVdaV2w1cUNXT19YakZQS0RWUVVBTUFGSTd4MkVqeC11Tzl4ZkY3ZXU4SnRIaTd6cWlXb1JYMzFadzByOFJlV2dUb2FLdkszd2tGT0JDWWNiWG1nbXBDcWpiajNRRTBLVldGZUIyaWM5WFg0OThqN1E2NUVNVGdVcFZlTy1sOU1icTc5SDVMTkxZaGfSAdcBQVVfeXFMT1hPbjBKcFVwaDNWTTdqNEZyM3M0R3Q3ZnFHTU4tQy1MdkhOODdIcjN2V0RxekVFSVd3cEsxYjJZa3pDQjlOSjVGYTlrSmpmUjZCRFR2VjZJY2hMeTU1QVFEcnAwYmN6Z0hNRVF5US0xS1lYNjNjMjZkRW5WcDlqZTNoSmdDYWpZYUJPUk5wcTh0eWhCanUwMl9nR18wVEFYSmFnN0RmeEJkNGJmd0ZDTnBRMkZhUThfUXZOazlHUFlBb1J3X2RxT2FUODRlRWFjNmh6THhhRkE?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "US Visa Bulletin Advances F2A, F4 Dates - Deccan Chronicle",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZHlfbmlIZmVNMG5mU1ZueWZOeGRZRUU2TjRWWGgxNm5VazJBVENKOXBlSmwtZURVN2pjZXNrOWlCY19Ddmc0VUhLLUVqUWxCaGF1SXVVSHNUUG9VbTJXRDg0Z2RCUnlfVE5tZWctX0FVT1FSUVN6eXg3X1p0YlRHd1JXOS0wOXAzeU5qZzVuTDdUOFc0cFFldkVzcGR1OWpubUR4UVFib9IBrAFBVV95cUxQOGh6TTE2VXhFYjRkV1k5eXA4Zm9JeTVMcGQ1b0xMOEhxUlA4SmItZHFJalJIb0VmdkdqRkdndUY0bFVrYllwNFdBTnlLcmdCdUl5VjVoVG4xVlBqaVU1YWFhMGc0NURoYXpTVlNuQU5Xd0laRTJKeGowYTVYWlMyOUVlanJkOU1QOTJUeFUwaUhOQzlLZ1JFZUFRRFV4Z2taUE4xX2hzRUJQV3pk?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Green Card Bulletin — Family and Employment Visas Mostly Freeze for December - The Korea Daily",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TVW9zWGh2dlU3NzJMMm5vMjdjSnowZ2VpSDFjUXNVNUVBN1p3VktNbzhMS3RTSEJXdXQtb1oyeWUyMWtRWWY3SkUzUml0bjV3R01EVGVaM05yS21wc3NxZjRNX1JMbzZBcWNKNlBtQQ?oc=5",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.federalregister.gov",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status for Streaked Horned Lark With a Section 4(d) Rule",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24304/endangered-and-threatened-wildlife-and-plants-threatened-species-status-for-streaked-horned-lark",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.federalregister.gov",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With a Section 4(d) Rule for Blanding's Turtle",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24221/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-a-section-4d-rule-for",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.federalregister.gov",
+      "title": "Endangered and Threatened Wildlife and Plants; Threatened Species Status With Section 4(d) Rule for the Cascade and Columbia Torrent Salamanders",
+      "url": "https://www.federalregister.gov/documents/2026/11/30/2026-24220/endangered-and-threatened-wildlife-and-plants-threatened-species-status-with-section-4d-rule-for-the",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "EB-5 Reserved Categories Remain Current: December Visa Bulletin Keeps Concurrent Filing Open - WR Immigration",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYzdfd1hCclV0NEtfQ1dhcmF4bVBncF9fd3Q2MjM1UW9wMkVFMTM0NVdiRFA3d2NlQ0IwQ3pFSnBQcnJTRWJEdHJsbVdacEZzQ3VFVWpBQmxrNlhGOVB6M192ODVNX0hSUXFXVVNFcGxaSlJLa3ZuRm9wQVBHbzRUYmgyTjN4UWtLeVFWRlgyQWw5UFA1MGZmdVBHX3NncXFxNzJnemtpYkpTZ2pIam5LRGQ5YU0?oc=5",
+      "at": "2026-11-29",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Green Card Update: Two Major Application Changes Coming in December - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQjJTOXlKdkJsNGlTcnBXalIwYkdTRk1aaFNFZ1hmbnZZXzlsdHFzQldRVEdTd1V3SkM4OXRFd0p6Y1FKaU10Slo2TXVqLXlTbHVpV09hUDItbG1pRVRVU2pKZlNSM0k0TnpDYUVyUEJfek4zUlpuZEg1Q0ZZTTBPSkpGeXE5bXBHTHJPbVpsY2NtdzJPS1czMHRtbUVhX2RuQUE?oc=5",
+      "at": "2026-11-29",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Green Card Update Shows Applicants With Biggest Gains: Full List of Changes - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVkJnUVdtZ1p3SjlxZVE2XzFDbE9BY09PVVZ5YnNyM0JWb2pCOGJMcjdDQ0x3bGFWeXBjeGtlNzhFLUhKQjlmTWp2SlJ1MnVsQ3dJcEN5cjJheFpJRWNyb1ZEd2xLRUZYaVd0OU1EZ295MHNNMklwTU1xaHV1RGVRTkVBT2JRRkd6c1ktUlZmenpRMlpaY2EybWpvRFZFYzNydThIdkJ2YnRySVNf?oc=5",
+      "at": "2026-11-29",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "USCIS December 2026 Chart: Dates for Filing Apply to All - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdEo3RnFwVnQ4VXg3b0JwVHRyMllkZkZ6NDZ6UVpUY1pxVkpnck5CdWhRSXNpUmVBSlF3a0Q4U0tuQTNmNzgwZE9UNkItektYSXVYMkxYbDdxZDZIaGVlRFJBb2l2V3pfOUQ0Zk0wbnlxZzI0NEhzc1M0ZlBhYXlvRlhJZUk?oc=5",
+      "at": "2026-11-28",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "December 2026 Visa Bulletin: F3 Mexico and F4 Philippines Jump a Year - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSEg4Mk56dlBTd2ZVa1ZXOGlYTGlhVWs2b25GT19GeFNxUGJveEVVUWRqM1hCdmMwTWhBcDE1VmNlT1RXdHdKdnY2RnlTQ3k3dGU1eVVZMVdFSkgxb3N6QmZVVUdEd2syV0ZSZG5qQUNURkFUaTNJLVlfaDd5dlJVMXRQU1djUQ?oc=5",
+      "at": "2026-11-28",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Waiting for a US Green Card? What the December 2026 Visa Bulletin means for Indians - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPeTZQQXJud0MzQS0zRmk0QV8zdXROVnF5bW1LYnUyRGRHZmRGYUQ2OVVRV2JaVzNCQzhsdjRaYVJoRWVOaEFqelN4aVZWczVxLWNyMWNhSFp6UnFyeGY1RE9NVkd6LWZ5TGpQQzRtU2p6Mnpac2xMNmIzNUN5SXA4OHJYT3BGZGJEaGU2UFBxOTNjRnZWSWVKUS1wRlRJS1hOcXAtaGZaSkduOGw2MFZxR1NlbGxmazNhSmZTNDhCbkpNUU5LNEdSOTNScFQxdFVwZmRScDZ4c9IB3gFBVV95cUxNUFF2SlR0QlZMeHVVNGJZei03RFNBdk9paFdmcXdkZmtlQ2oxS1BTN3JCM1RxWjg4bTZvMDdrQmcxSHBsbG1pU0pQWnNFNmpMYlY2R3lxLXdnd05wcm5jYW1qMFdRaXk0WF9Xbi1Vc2VWTTFJSmhZMGxRQ2RBMTdTMm5MQlVoaU1USWM2Rmg3TmRfY3lUeEpXN1BLNk9Dcm1oU2EyZGdiV01hQjZLa2J5NUd3dVBCTU9DRkItVzZYRU14YkVLYmU1SVktbGMtMXN5RVlRYjdqY2E1OW81Mnc?oc=5",
+      "at": "2026-11-28",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "This Week in Immigration: November 27, 2026 - Boundless Immigration",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9RZUxCTVA5X1pNZllKOHAxcV9WSkQ4NGJPQ1BzMTBzZGFBbWFWdnFQcnd2dE9rS0Z2V0U5ODUyRDc1eFE1RXpES09aaEVURG5PQzJza2VuOWZsZFdYMUNSalM4b0RQa0ljMF93a09Fckctdw?oc=5",
+      "at": "2026-11-27",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Green Card Update: USCIS Tightens Rules for Abused Migrant Children - Newsweek",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZnBwcW1MNmlMSHpPRFlPVTVILS04Z3BBbV9jWldOU0F3d25OOHNiRFRpam1KZkRlZy1kRjBkVjVWdVJpUXRTQzZaRGtyOG5zSDlRSVo1dVVkQVl2a0lyU3pYWkY1aFJzYnVkNnFiTWZoenB1bmE4dlAyM3B4SFgwMlpONGwzSzRLQWhmbXAwdjI1dk9ya1JKUkNmbXhMRjVKTFE?oc=5",
+      "at": "2026-11-26",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "Update: USCIS Appears to Transfer Nearly Half a Million I-130 Petitions for Immediate Relatives to Local Field Offices - Chodorow Law Offices",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRVloSEZ0bEFlWk9GWVJiYm9pNXBFdEJPNFJOWTI0ZER1a3BDSUZNOHpmT29DOFprLXhhSGhTMThmVGVPU2owRVlZVkdVUkhseTdiQm9GM2dXR2kwQ0VXRFVITkk0MVFpcWhnbzNST3JMYXF4endtYUJqdmVvblgwYVF4VFQ0V215WjlySFBjOUd5bUxoMURfakY0VTAwdFhEUXZidWRoZXpGRkVzclRpRUtsRnpwTzVYUHFZWGVXN2Y5cTNJZmcta1IwMHBSZw?oc=5",
+      "at": "2026-11-26",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
+      "title": "EB-5 Fraud Investigations: USCIS Eyes Sayari Corporate Data Tool - immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3AySldvZ21PUmxCTk9LYUNacFdCT3BpVklyY0JTei11WFlXR1JCeWxnUkxYNzdKNGdiRHZHUE9Ba2pYQmk3MGNPMmNjb1dtY0E5eHlEcFRoUTZBNTdhM25nWkFMbmprQWxIaFpsM2RSejY2T240bkxuM0Jtc2xQOEo1bF9CLS1FRHVnTQ?oc=5",
+      "at": "2026-11-25",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.federalregister.gov",
+      "title": "Control of Communicable Diseases; Foreign Quarantine",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23990/control-of-communicable-diseases-foreign-quarantine",
+      "at": "2026-11-25",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.federalregister.gov",
+      "title": "Agency Information Collection Activities: Supplemental Nutrition Assistance Program (SNAP) Forms: Applications, Periodic Reporting, and Notices",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23986/agency-information-collection-activities-supplemental-nutrition-assistance-program-snap-forms",
+      "at": "2026-11-25",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.federalregister.gov",
+      "title": "Request for Comments Regarding International Trade Commission's Economic Analysis",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23981/request-for-comments-regarding-international-trade-commissions-economic-analysis",
+      "at": "2026-11-25",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.federalregister.gov",
+      "title": "Endangered and Threatened Wildlife and Plants; Endangered Species Status for Peppered Shiner",
+      "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23968/endangered-and-threatened-wildlife-and-plants-endangered-species-status-for-peppered-shiner",
+      "at": "2026-11-25",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
     {
       "source": "rss/news.google.com",
       "title": "Worried about your H-1B renewal? New DHS proposal could affect 208,000 visa petitions - The American Bazaar",
@@ -187,6 +531,14 @@
     },
     {
       "source": "rss/news.google.com",
+      "title": "USCIS AOS Memo: What Employers and Employees Should Know - Boundless Immigration",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQa0VnbkRPX05VTVhNX0EzOGRqRXlyTUYtQml0dC1sUGoyZUxMMFdLb2NOcEE4LWhIRlJrblFoQlBPaW9IS200SEd4T21YcmFWVHI0U3p0Q1ZyUDZoSkNIWFhzMExad3NpZkhzUTBJcTEzOFBCVlFFVmRjSThRY0Q4aHV0MFNxTEo4Rnp5bnlMNWduOUY4SVU0WGFiVWZ6TjZQXzhFU2ZySQ?oc=5",
+      "at": "2026-11-24",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/news.google.com",
       "title": "United States: Planning for a Possible Federal Shutdown After December 11 - Fragomen",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOend4Ym45ZzM2T0tYZG5HR1dmVTd1ZnpHak84ZGhhQ1VnUlRPak8tUUE2am9iN3RkUDFGTHdXRmpBa1p5bjlSSTQwVHk1S01iNHdpWjRidUJXejFZUEhMb3lpejRlNWZOWHJMOGU0YmtHVzJDVjVncFJXRzAtbkFQYm83MG9sc2c1QV9YcDFzZTN1aDBRME9aQWlKVWduUVJKdUhXTkZmemNBNGNzbDgyMw?oc=5",
       "at": "2026-11-23",
@@ -286,358 +638,6 @@
       "title": "The Latest Green Card Processing Times - 2026 - Boundless - Boundless Immigration",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUnhLUnp1NlRJWWVCbzA3TUUxVFota2ZLczVCanJsZldYLTQtRFlOOWZJZkIxdE9uY2hxV1dsVGpLZXNDMWstX0owTEQtQ0JCclFpLXVmei1OWXNUZlJuZ2hqd1N4V2kyUmZrUEo5a3lCRV9EaDdNUWdnMzRJY0VHWTJadw?oc=5",
       "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Trump’s ICE is reviving decades-old cases to deport green card holders - EL PAÍS English",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPd2dEaVR5Y011V3Z5dnRvOU90VVotamZkTnFYc01FalRjc3RyLVNjd2tXUEctMzBSOTBvR3ZSQnRLUHoyQl8xMS1tcVp4QW1hV3RXREhoVWxjOUJSWkV4MVYtQjJmQVplRDYycG5qVkdVZVhWM2JLTTB1WGYwcV9oazFtT0FWYkdJa0dLdXRnUmJOTWwtM1Q2emVMc3dYNDBDWXZQZk9XUnduUlNUc25MOU83V3V1VU3SAcsBQVVfeXFMTmdtQmtydlhpR0RHd2xCb1k0c3hrMGUxbzFZV05TemxSUWViaW84WlcyYi1XSUk0MmxXX1M3VExDdUFEWTNKbDVaeXlueTBwWC1la3ZxeDZ2T1RlckVEaE5EdnpxZ24xNEVRVXJaN0xXTmllWUxFUDNvTUhqYU5GT2RESTZHQTVOS3FRenYwRTlPeC1KZzhiVUFkX1NoNTY0b2FObmpjWmpUWlMzNEpwckpmSmwwU29waEhyZlpoeGQtdnVyRVJXVUFqaTA?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "US Immigration Officials Detained a Graduate Student - The Scientist",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPa0k2X1B1WTlicHZISjctMm5ZTkVOQTVMTkR4RE1oWDlFd3R6ZzZjdnd6VVNWMFl6bW10VTE3NGUxT0xqVi1RdHpaa0IweUJhRkhBNm5EVzVsb0puLTJMNWtVY0kwTjFYNmhJeHE2Q2ZyLWFPb3g4dWtRSUdta0l3NUV5SWRmNGExRTJHZTNHdlB1dw?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Trump administration deported US citizen to Mexico, DoJ admits in court - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd3BSN3dxZkVHUm5oWTVBYk9taGNRcGFFT1l5OExsWkxiWXNuc0prSG96VFo5dUpVZGx4eWRmNEszMHJWSlFCYmFHSFlTU3VGb0F2ZWZ4c0Y1ejNyOHRpSkNJRkxEdm1JNXNqWU92SFJ3QkVwMEtoQmM0R2ZfejRQTE1sN1pHelE1c3FtdFN0TUlFSHN4R2pV?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "End slavery in US immigration detention centers - FreedomUnited",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRFJDaDI1SWY2NU14dTRUVmc3ajR2TnRNVnNZVzhZMEFMTW1CaXZWYkFlcDhpd3VUYThVMDVxZ0h6SnBEMlBJQmpHdjJIN3NIU1NVRU9rWVFERWMxb0w2Y2NrRWZOWkpxMVgtU25nZE50alBrS2lyWERKUjNXaEJDNExR?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "New Green Card Route Proposed for Immigrants Facing Deportation - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSU80M3V6YS1ORS1XRVlpUGRkakpXbUpCYmxwb0xvYXhfN1FhdGhKMVBaWldDWXFSRDNZMlVtYW5Rdm5Tb2t5VDZXMHZUR29YajlweG14STlWWV9obkZtV2JnWFFWcHllc3Z2SXUyYk1ITXRVYUJsNFhqblh1SWQ2cVVGZTJTbXN4eThFTWd0VmlxU1ZwNHJ6bQ?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "U.S. EB-5 Investment: Green Card Approval and Fund Exit - The Courier-Journal",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2lrbWFlWURfbTFtMWJMVEVBMFBrVjk0M0Z1NU13RWlQaXhVVE91b3daVkRHMEtlRXV0THpNV1NRUU5BNE04ZkJaV0lieFc4Um1LN3JXQTlPSm9IX29rUnRVRldrdjVqbG4zNW1nRlAxV3VwcXJ4bHJ1YVBWdTRxTlpINVl3elREek1kS2RnWk9qREtNUVhwTnI5VnpxczRKSWc3SlJHcE5GaXFnc0lIQlFRTQ?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Democrats Secure Historic House Majority, Ukraine Destroys Russian Warship, New Green Card Route Proposal: The Bulletin, Nov. 23 - Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX2tmUGtkeGwxeE1PTUZ2c09tVTlhNGpHY0l5Q1hrU2l3X3gzRzloRTVhOEZ5ajZlRUlDUUxFMXBrNmVkODhtc3hpYXhaalM3c3kxWXJKb1dGRy1nNjdIZXdhLWxobHlqMlBMbDhibW1EZVNQbmtmWGJuU0xoM2dNTTNPeEZPbDRTMWItSDg4d2NqNGhCX0RJY3pTZ1NVU0pDX2pkMlJfcjdRdEgyVjJhZU4wR0U0anFyeEpZc1FMQUcxUDhaSnFVbGlhWEdBdVJvTTVldHJQaG12QjVLVGxpOVp5N3F4ZFV2clhB?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Long green card wait times turn the U.S. into Calypsos island - pmg-ky1.com",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ2txYlR2TFBybmg3Skt0eFBEWFhmSDZ6LVNhczZDSVo5V2syaHVFSklNMjBzOTV0eFg4QTVJaWhHMzljR1pBbE9IUTZPcURoc29mekFvdGFuVGwxc1ljcndzUmNCZF9mQ0VpNDZCRURtNE0zLTRmTHNjcE5fQ0dKcUU2T2pDdHBKZE4tSHhLdE40WmJBM05SRlpGUXFxOXR4M0pMZkl2TGRMRGkzMS1XQmxWZWNDMGhLMjdqZXFBSVFvOE14Q3RidjZMOXRlM2IxY0ZjR3VNQ1BwdnZ0Vlo2d3dWZDRicEtt?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Mass. AG sues ICE over courthouse arrests - WCVB",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSkNFdDFFelJXUDhsYkRNbk4yLVFLTUN3d2gxWDBfZEc0ek5IZlFwQU11bGFWdlgxM1VaWGs4TEpwRTROc1ZHaTV2RGQ3ZDJzajFibDdVVTFWcFFFejlSRnVKWEJvUG5vaTZYc2Y3d3NhWlVSVlRabjVETktDMTR3SnJBbHVwRFJ4RHpoa01xOHAwdlRUTlE?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "US Immigration Border Patrol - chronicleonline.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeWdCVllUSEg0MlpjUTFrUnZuMGxxRjBELVJsTDJob09YU01Ub21oaWdfZm9nNzFhVzFRQjdjSUxfdE4yeHg1cGFWdmU2QzQwdmlRaVFCeFkwMG1JUEVxMDIyUklPNjJZYVp6ZTYwRkhxZEVyR3dGajVxUk5rb0VyYkpUbHoxN2ZuLXlkeVE4Sm50bzVIU0MxZDRTckpybDhSV2NERGhZWW9JelZCeC1HOGJjbFJSYXNuTEgxZ0dBWQ?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Massachusetts attorney general sues ICE over state courthouse arrests - WJAR",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPNE9kZTM0azFKeDFwbGlPMU8zUl81MmgtUzdZWUhxSUtWY3cyZncwT2RNSmZJTmMybTRtUG5WbElObnY1RmZNWGlnUktZcDh2dUVyemV5MlRacHByTWR2VllZZjhqYXdHalBjM2F6SGJwbFM2SFZVR3VocnBhZzY2QWJSODB0cHBVX1kzMXc1dlViYVVoT1pXOEN3VGFOR2tFTGdxRzJpa1BvTVZZb0dsUWV4N0dlUHJZV1hiUzJXcEE0M2NwV3RUZTdVY1V4T1hzd0x1V2U0d0EtcXR1c01sUHlwS3lZc2pFbGFjYmhwNHV2N0duQjdsRkZ3?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "CrowdStrike Buys Zscaler: What It Means for H-1B and Green Card Cases - immigration-analytics.com",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wR0FDR2cxdl9vRklOcU5WRkp2U3ZjU3c5bW1uUWFLSlY0djlXMEJWandrMkNlZzhBVmFwZUNiUHJTYlVRTXA4c0ZzcHFsc3NsbFFnaDh6ODE3RHNLWG82SjFoNHFVREtWMzBkN0NsZVREM3Q2b1JkZ2RB?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Florida Cities Rebel Against Role in Trump Immigration Crackdown - Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckY5OHZwNHBVOVB1OV9qeEFnZUYyTVNpYXcyeW9wbDB0MWx6SlFKOWZyOWNoTFpGekVyeDV6cnRPeGpwSXA5WHk0dXFaR3FMZ0phdFl1VC1SZXE0YU5MZ1BsUnBkZWtGTkFWSGJ4Ym1wRU5FRS1MbWJkUVlOWFNlSGZkUVhKOWoxaGwtQU5leVdZb1hybnpzVmRHYVY2M0Y0eEZrNEltTFBueDdFdmx3cW9veWpDUQ?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "New U.S. immigration bill could protect some from deportation - Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTWdLOURGRU9WTTkwdi1PeDhURDZ4RUUwbXViQkU3SlhyVnVIQ09NR1lzMlJWS2RBaVVuZjlOczBDbzFmQTJsU05yNHQ1bXBMeVFoc3RCY0hzc2lYdFpTLTZyR2RRSllfbVAxSlNhVlFmSXpqZTdsLTFGdk03RVJxSERyd250LWxTbXNXUlhnRQ?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Nassau County T Visa Immigration Attorney Rajat Shankar Explains Adjustment of Status From T Visa to Green Card - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcEhFTm9WSGJLYi1GaFEtQmVldXlpamZBOGhPbjA1MXVrUlZjVkFhdndXVVU0ZUFLZURkWFlxZ2ZSdnlvTUlYelJGSUFFRU0xbV9mRUQyNGFVX1hFQjlNaFNvQWNKXzdLaG41cjdRLVBSNWlORVdDRW1fSGNLODB4OC1aMVlOM1ZacFkzVXV5TnBKVVppY21maXcxMnhFSWpvUjJ1aExPdUtKRmlsc0taVE5MVUlyVndQOG1Rc2ZoLVhCdUhqNlZfS1gwc1AteWV4YmFXODQ4aXNIVW1FVVlpZldEMVlnY2lHeWo3LWZHZk5kSGVtamc?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "U.S. Immigration Fund Announces Investor Repayment for Via 57 West EB-5 Project in Manhattan - The Joplin Globe",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNT0ctY0tOS0xSc2tvT2hZRHlQajNHOUpQQkcwWmh0QURGM2VGa1kwS0ladkl4ODFpaVZXUTdXQzlSSzFCdHlaYnZCcW5tc3k3cWVSS05fNnJNMGFpODg3NWp1SUZWcTJyMFNrMXhaN1BwRW9QME9KY3VMYWZ3ZzBMNWtOdG9xa29sdU5IbU5SbmhiM3puWjhOTmJYV0VYLW1weFk5MHpTX3dtdzlIOUJjdlpHZWM2dllhS2EyS1A5RjJoXzZJNHJTT0dRSVIwZ09WMGlHTGE2eXk2SDV6QmpNX1hjb3ZEeTZCNnNGMlFQZXR4dWpXS3FkcnBYaHlrbVNUTTlQWHIzQWNsc2NuSHVnS0dR?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "FL-U.S.-IMMIGRATION-FUND - Black Hills Pioneer",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQzBNdlYxRjMtU01RTlNKOGtCbHFDdnA1bVRPcDJHNkt3bzJWRFRpN01wQURHNzVUQTU0R0wya0J5ckZWWHZlTWpSOEFXVUFuZkg0cUYxNkdRaWZGcC04SFQzU0ZPeHMydHVPQTJ4S0Q3d29xSHhNRzRRNlJvbGNnblhlN0UwNDVZeFhKLVE2YURWV01qV2RjODVsS3gyM0M4cXR6UnZuWmY0d0RZTUdhcVdn?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "House Democrats Propose Green Card Path for Long-Term Immigrants - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12d0l6NDZwZEtxRXJ4N053Q3AxVUl5N1JTa0hCVlp6aWZ3MG9jb1NFTnN4eWdpYU9wWEdBdGU2NjQwR1BpcERwSXRwdFNKMG5KMkxrQi1NVmlqVlFKT3Bnb0VlbFo1U21IV3c?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "U.S. Immigration Fund Announces Investor Repayment for Via 57 West EB-5 Project in Manhattan - Business Wire",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUx2bHV3X1FJU1h3STJLclhpNWc4LWxfb3lLQmxCTTdNM0p1Yy11WURhSl9YV0Z2S01GaGRLMG5RWFNDZ2xNVHJKY0VGX294ZkZkNm10WkFGMFBoQzh5czBvRDNkYzVyZkY2VC1iallsbXZlbURrSDhPRjNadldBdXJnMFpuelBDNVJXUUY1VzZZeGQ0RDJFVFdiaHBsR2Y1VWFYUGlub3Zsd1VyTWJxN3NRSUtjTmNhUjhLRUNveVdnUm42bndzQlE0ZWpJaG5nTjBXMm1rcV83ZFhjUGpNWjZncw?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Democrats propose new Green Card path for immigrants at risk of deportation - FlipItMoney",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0tzYnlDQVgyQjFTR2w2Z1ljSzd6cGtTcGduOVJaNEVuWGZheUM1N0F3VVBTa1hCNmpESm5FZFRxLWJkajYwOTJkZ2hLc2ZUOV9ZN0dTWlpSWTFJU3lrR25yOHQ3ZTBUdmRnUnh6aUViLUViSlBHRVRSY3R5Z0dKNGVRMkZaNTRWVnlkVTJGRXJpckxVUjI2Mm43SU5kRzZFc2Y3WA?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Leftists screaming and shouting to try and get US immigration system reform - News24",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPWHdfWXBFanBhNmZ6alQteEtwRGJ5TFV0dGNvSHItbTFRcEVNNS10QlhkNEh5bnF5M2pfcDBiYzFDeWNWb0dsSjF4YTI1aVJaSE9nXzQwMThvOFFpM0dXUzFJcFZqVml3OUl6WjFaWUF3alhDV3h2TTZUc1p4dUpfTFV0b3lmS21SS290NmVna2NxakNkTmxoQkFXVDlSQUJENWhTX2JDRDhYQ2E0UmNiTThrT3oxRmQwWkhuZ280V0Q4WHVFSnN4eXl5LVU2Rzh4aDBqb1k1bzRWUHJmbHRjdlBGMlliYTBNNEY3V0VFMVlRZ9IB9wFBVV95cUxNMnd4MWdUV2gxOF9lcXlnTlVnNFlEazFxdjJHZFlBRjJGakhLOVRoLTBTdmNZcE9ldEJUeDBQWXpfRmU1eDhyRHlBV25Na1JuZHk5dHJUY3FVM3pkbmh3UG9KNHNmRkZGUWE3aFdFY24tclE2T1pDNFpHemd0MjZJd1dwRWdYQUpIbjRSeVY3X2RxTlN0bGZreHhoTlRMRHpxNHJKZ2ZES1BfcU9CSGRvdUNOSEtNY1BLa3hoMU9KREhRMXdZeUNJQ0hPZU1HWGRaUGQ5R1dHM0N5Z2tyY3lxQnFQYTFQUzZuLUFuZ3RURjY4cU5kUElB?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Indian-origin man detained by US immigration authorities after Texas conviction - Mid-Day",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPT2VhZGN4d2pUZVBoYzU5U2dnYXRqemtNR2xTRm5LYjR4YkFjVkttSzFwYUZyVWwwT08wdHFoS3NqUVJlRDI5TTVPaWtManlfUVd1V3pGRkhOU01MRlUxYmIyTERsNkpzeTViSDRORTFxWUJ5cVV5aGYwRVcxYTI4WURzT05vWDN6LVd3NE5rSnZad3dBckF3QUg0UF8zdGpsT1h5aDdyRGlVd2RFS3FHMm1GNTVDOGdCbUFBSjc5SzJQSkRCQVNad2dTdm9fM05FdzRhSHkySGxwZFRuaWQ2bkV3?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "More Than 400,000 Mexicans Face Deportation in the U.S. - teleSUR English",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oYnIzVHlMNWZZVGtZUEN2Q3BiMG13OE5ETzV3enZ1ODd5eC1BdFJ0REVqSUxVWXdqandxTjF3N0hlZ2pyTGtIdmNsRFVValBwbmVJUjBMcUhBc0kzcWFURTg3YmJZeEJGYlNfOVZnaTBuNHZXbkxj?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "US Moves to Scrap Fast-Track Green Card Pathway for 3 Categories of Foreigners - Legit News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUFpTb1pEMlYwYUpFUFNYb0ZsbU9Ta3FXSTJrRGVvVWJkR1NiSjdyaUN4c1FMaENPOE8yYlY4dnV5NkdlYy00WEdHQ1dmbU50OUxnbUg3ZFM2V2FldlhPamVrUnpjc21RZWZ5bmd2Z0J2QWpVT3AwVW5QTzhtXzZybjk0eXJKMlhwVjhZSkY3NVFFdmEwQ3JBSHNraG12dHpk?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "US to close fast-track green card pathway for 3 categories of foreigners - Yen News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeFlsMDlaQ1YyMWFHYUFPd2lvX2g2aE1EcmwydE9fT2xyQlVpM3otbWI0SDhGQ3pRZWFvVkhVdTZJcDFpSjFuM1lHX0JXT0VGQlpHczh0akFFaE1RUjMzVVF3b3dHMTdValNGRWNWQ2xoSV9Hck1QM1JMZ3BVRnd1SEVkNGVEQWpNaGpvdkdqNkJ5d1lRQjE5dHg5VE9ydzlu?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Democrats Propose Green Card Pathway for Long-Term Immigrants - Limapagi",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBOcXhnSWt5NnVrYjQxSHhTallPaEZ6SmNPTW5XWnBERS10bHBLdmFPT1o5Qjl2ckdpcVhWZDZYeVNXa1dmZGlkVTRlZk1Va1BLNjlLT3pTWUx0Ti1kQldsZUFISmJpbVZTcWQ0Ui1qVXBDZw?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "US Immigration Enforcement: 1,389 Indian Children Detained Since FY23 - Siliconindia",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVVRxc2h3cUpsTnE0VHItN3NUcW80S0N6TUVoZnVaY2Q3NTZ6V2xKZ3pZdEFhUS1kTXE2LTF3bDRFTy1FS2p6WmVUXzYyZzhZeWJkazJVRWlPYmR3MW1zU1ZYdTBKNlR2Q01oeEp6SEZTYWpDTFFiMThxWHp4dmlsQWRDOUFkcjBCanRINndSYjV6WmUxeUtwOFlDdzdBXzNIcDJnaGFLbmlnNkR5U1lON2lEdkYwVDNJV0Z4dTRXX1N3WmtNc1RzT3BlZw?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Protect Our Neighbours Act Green Card Route Proposed For Immigrants Facing Deportation After 10-Year Order Expiry; What Is It And Who Is Eligible? - The Sunday Guardian",
-      "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPLUR1MzRhSWc2TGRFenRhNXlzdFRIcUMyYkYyQU5zN3Y5UUY1cWJqd3k1ZTBWQ3k5TW1haGlVb2JyclFxSFJrNEN5MEpHSVZZNEtKNXAyeERReGZwWXJZS1FlVnlYTDV5QjJXanVVbG1JN1NIVWVTZVc2dXFmb0duQXBic2o1dU15YXJQd25NcEZSSmNVcnBaQllrQ194di1sMnZnQnllOW10VmxtWWQwZFNYZ3ZPWEVoV3VTOV8zVHRFdzNsNFlkVXRWTTVmck1QZ1FrLVI0LURfMWVvWXRnb0l6djNwajk1MkR2T0l0UldtM180V0lmMTMtXzI2dk84Wm15bUxFaVFmYnh6Q0dZb2hHWG53YXFp?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Record Number of Indians Arrested in US Immigration Crackdown - RTV English",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ0F6SXJzU056MWIxYm1PVjFVWEtrcDBKUnN3U2w3VzR6SHJtSE0zRDdhdG9Oc1pWTXFRUUI2VFV2M2p6bHRBLU5LTjl1WUZuYlBEaUd1RUlrWTJaTUZaSmVNS1p5bzNnQzdSTUZET1EwTUUxM0VGN0hmME80R2lUdkU0Z0lZTTVVVURtU1RYT1ZRTl80?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Democrats Propose Green Card Path for Immigrants Facing Deportation - SuaraGarut.ID",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbDVFR2lRbjRUUGdZbjJ5cGpLMEVGc3MtX1VZTjdaaDBOcDdHamxOUlU1aXhFOVl2dW9QS3BzTkFPVDJGS2pLN3JCYkx3UF81MmN2SC1jMDNNbGRWZUY5c1l6Y0tuTk4zX1AyODBGbVdNTHl3?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "US approves green card route for citizens of 1 African country & family members - Yen News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa1d0bnI5cS02T3J4cFBzY0hQTHc4UzhjdWstbG5hUEl0RWJmYnNXTXMxc0FVbUphZUlFcTZSVXBDLUNTNDAwYXVwbDVtS1hfNWZfRjhldjlmSXZpb3lMTDBRMTlWZE40SnhrdEhwU2pRSmhqTThQSTFjUzYwc2hRR0pkb29BbUR0NklzM1h2eEVRWXZGTkFNeWh6QTV3Z2xOS2lpdmRtNDdFSVY5ZDdmM1NwYWNSQQ?oc=5",
-      "at": "2026-11-23",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "USCIS Tightens Green Card Rules for Young Immigrants: How Does It Affect Them? - CubaHeadlines",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tUV8xbUFlZ0JwTDU4V1JiNUc5RVRNYkFkVmE0ajhnT0FHMUNxRnpNek5CMHdKZG80cjZUc2JZQVhpcWdzOTliNVRubU1Mb0dHMlFrM2pkOWc?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "USCIS tightens Green Card rules for young migrants with certain types of status: what changes and who does it affect? - CiberCuba",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREpwQm1uWmVfZTFwU1FPZzhaMHlzdG5BV09YeS1rdi1Zc2FhN2h4S2RMdVhDclJVUkVXcGZWTFQ0NmljU3lrRFc4TjNNZDNmS1RiMXNYVDVrNjU1cjhwcG1XQXgwZG9obFlwcDNkS19HTHZxczdvb1hSNjJKMTRaV2c3U3RRRWpxa0NaZHhpR3lTSDNBOHhlSHpOcHNTWE93SFNVOEFDOXd0d1lWYUJJUGNuZW9ZS016UGpzTFJsQS1IUQ?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Labor Department Proposes Sweeping Changes To PERM Green Card Process - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWVFBc21UbnN6WXc3U3ZyY2Focmt4aVhtQkZOckFyRi1JdVFqaTQ4cDJhYkhENXM2Nm1JTjREWnlkQTM0TW41a1NPa3FTSm4xVU5MSncxcWdpY3gxZ1BKZkVHaUJueWFwMWJFSTRtT1o3Z2M4alpiV3AwUHdQcnA0TkJkcC1HTXQzQWsxT0VFZnUtSVNtZzNFRkdmZmMzcXdPLVZBSmpZS2plM1RZZ0tuY1NBMGExa3UzTUVHWnFTVFpZelk2VTRHYUdtc0I5QQ?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "US immigration officers make arrests at Seattle airport in ‘distressing’ scene, delaying flight - Arab News",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR2x6eEVNT2RhX2FCVTZJOHM2blV1Z0tZSkRwdkxLNDVLN2RMREtRSmtTcS1LMGh6MjJ5eWZsMHF4bHJRX0x2LW9BVmM0TFlPVkJSOHBycFVuRlpRYVhLQjNKLUFXeUxPZWxuckNMNk5rdk5CUmVxYkJhY2Vwc2x5Zm1KWF9yRkdwWEpaV01PRWZfX0Q1eklORkgwNUNIU3dFR29xM2hJMEN3aTVMQUpRUzIyZ014aGJNNzFvaUNnOUNoODl4NXNGVElOTQ?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Trump administration’s green card rules would make it harder to hire nurses - Reason Magazine",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTUVKYVJqcWs2TDlDSFNrRXJhcUY5d3E4alV2S2RvWDJHVHFRZ0lNQjBLdUJZbjQ3ZTVZbVZxZzhKeDU3WmdmLTRhcW5ObVFMYVJSWGFaQlZ6Q1hHQmVScmkzb1RSc0VWQnY0ekpkd2JES09UQXg5Q09mVTctNFJGd0N1Yy0waXNkZlpWYWxDelRLaDkxSUZkY3pSWmNJWUZvMGlBeGtwcC01dXFYSTRYR1BVWUFua3I0U2FwVA?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Nurse Green Card Fast Track Would End Under Labor Department Proposal - Nurse.org",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04NExvS2t4UnZkTEpIMm5hbHVkeFRuNjFMdUZ2T0hISklVaGJtdTlXZFZPUnlCMmdyRGZHZlBtczB4Wkh6eE00VXpIU2RfVThrNGFQRUpsWExQYjlUY1RDOXpOYll1bXdKY05HN2VSa0g2MHZrSHc?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Washington Gov. Bob Ferguson 'outraged' by ICE actions at Seattle airport - WSAW",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOWU91cS02UkxhaE4xeDlVQ2FRdVdsbjFOR1RMMVVxVGlIaE5LeHdQbF83X1dpN3pFTXhmRjRsNWZWRS1sNWEzZmFnRldORWpxZUJfc0tNUGhtM24yWVJ3WWZhSjB1b1A5ZTNLNGh2c2xxcGFGQzR5dnFKQTdld1NPQTg3MjIwbDdhT2FNN2ZuWWM5NGNpal9ZeWZLWnpYYm44cEpXZXYyb3Z0UQ?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Washington Gov. Bob Ferguson 'outraged' by ICE actions at Seattle airport - WILX",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeFRBdWdPZk5jMER0YlRXZWtpQUhyb29WUW9Mdzg3REFxSlJmdTJKWXNjOVl6RUhGRDNiLXJSU2lJdzZnaFhmUUJpMDQ5VGs0MjE4dlYtVlJQNnd1SHg5TDNVd2xaZHI2a3JVN01CRUxiTW1PRXRFcWtvMDJPVzNFTkN3MXlHMEs3M3VEMVdydTVHWUpWZlNXc21jUHBnOUhjdEludVZrdFY5QQ?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Washington Gov. Bob Ferguson 'outraged' by ICE actions at Seattle airport - WJHG",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTUtQVjRJYzc4d0Mzd3UtR2lJQXVEOElZVjNFQVJfcGpCdjI0NGdfbmItcmMtS2VSZk5aRzg5WUI5ejBzWHRaMzgxQlYxcE1jNlRhTlUxelpjdXNCWmRVdzloTGFSeTFKWmN4Z2NvY3dWTzdGd2RmUU1hN1RqX3J3QjhqcFdNQ3RSVkNuOGtNUXYzV3JfVDhJN1BPLW5Kd1B2MWxlMzZOS2VUQQ?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Demonstrators gather in SeaTac after two detained boarding Alaska flight - USA Today",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOampOX1NNOWtKZVBiS2ZvcHBEU19JVXhpdkFWbUx5azdOTXVndGpWYlVTczVZYUJrQmhIZmU4d2lQcVRTVzFGbkhzX2ZLOEJ2SURCUXFsbmdqRFNORDFzVEoxLTlYVXlTbUEyQmJ6VXVsU0RrdTl5MW9KSW11dUVScllHYkZZUkNseXhhRGljdzVqRTZxNW1MZ0VpSlFJVlFWRm1xazlRZTdSb3VnWGwwdDk1ejVSNXN2V0tGUVBVS054RlVFRldVSm9xUzVjLVZ6SERZ?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "U.S. immigration officers arrest 2 passengers boarding Alaska Airlines flight in Seattle | Strashin-0900 - CBC",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94SGZjd2dXQ0dTbWxybTVQNzV0R1N6ZFBOdnREalhzTGN1NUItR19pYlctS0lGY2lvMHhTaGVQNnI5dExHQ09ldHFneWZxamJzSDVOODh2SnJidw?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Washington Gov. Bob Ferguson 'outraged' by ICE actions at Seattle airport - KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1lMMWYyTExvc0hVMEhNYkxlbTMyeEQ3dmZVLUYzYkVLUVhEQ0RmNU05Z2lQTlFTMjdac3ZwVEpKT0N0djR1aC1CYTk5YTdVX0RIQXdBaUZ0aXhzN3JZdFFyTE9JVzlxenZ6X09CMHM5UFZRWmppWHRrT3ZZY2x1OWpVOFdJWnFUbGoxZWwyMFdDcEJrcHkxOHY0RldvdWtWeUJpMll1ZWk0WXZNb0E?oc=5",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/news.google.com",
-      "title": "Washington governor condemns US immigration arrests on airport boarding bridge - 联合早报",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYWtnX2NETHhmRUk5cnFvM3pFUmJ1NGpzSTFYSDA0RXNZQ2dpTzFFUDBZLUVyUjdkYXozcXgwbXpndjFFZVVrNHlJRUtFT3hGNzZiVWZWQVRWZERaekxiUVdnVWlkcTBNQmg2VEtYRXNvM2hGaGpPNnlaN2VfREZLWlhkZkVwNVJLTE11RFpxT0hnZVl3N2h3U0U2ZnE1dGdCMk9XZ0hXNGFtODEzUUlKcGRmSS1RUQ?oc=5",
-      "at": "2026-11-22",
       "signal": 0,
       "seen": "2026-11-24"
     }

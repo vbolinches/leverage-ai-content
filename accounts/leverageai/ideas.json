@@ -1,6 +1,254 @@
 {
-  "updated": "2026-11-24",
+  "updated": "2026-12-02",
   "items": [
+    {
+      "source": "hn/Claude AI",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "at": "2026-12-01",
+      "signal": 332,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette 1.0a46",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "ty 1.0",
+      "url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "AT Protocol: The Spaces Public Beta is Now Live",
+      "url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Josh Dunsterville",
+      "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette 1.0a45",
+      "url": "https://simonwillison.net/2026/Dec/1/datasette/",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Anthropic seemed poised to end privacy — then its research dropped",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Muse Charm launches this week, and it’s going on sale today",
+      "url": "https://www.theverge.com/tech/1037317/meta-muse-charm-ai-agent-gadget-price-release-date",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+      "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "at": "2026-12-01",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Week Progress",
+      "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Anthropic says its AI hasn’t broken current encryption standards",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047388/a-mystery-cybersecurity-paper-is-sowing-panic-in-the-ai-world",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "OpenAI countersues Apple for allegedly stealing trade secrets",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046922/openai-apple-trade-secrets-countersuit",
+      "at": "2026-11-30",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Lenny's Podcast: Coding is solved—now what do we do?",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "at": "2026-11-29",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "at": "2026-11-29",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "at": "2026-11-28",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-charts-pie 0.1a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "at": "2026-11-28",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-charts 0.5a0",
+      "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+      "at": "2026-11-28",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-charts 0.4a0",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "at": "2026-11-27",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-mcp 0.4",
+      "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "at": "2026-11-27",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Jack Despain Zhou",
+      "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
+      "at": "2026-11-26",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
+      "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
+      "at": "2026-11-26",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "The New York Times warns photographers not to update Photoshop over AI features",
+      "url": "https://simonwillison.net/2026/Nov/26/hn-50651685/",
+      "at": "2026-11-26",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Scott Aaronson",
+      "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
+      "at": "2026-11-25",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-charts 0.3a0",
+      "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
+      "at": "2026-11-25",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "hn/Claude AI",
+      "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
+      "url": "https://news.ycombinator.com/item?id=50633601",
+      "at": "2026-11-24",
+      "signal": 41,
+      "seen": "2026-12-02"
+    },
     {
       "source": "rss/simonwillison.net",
       "title": "datasette-charts 0.2a0",
@@ -32,6 +280,30 @@
       "at": "2026-11-24",
       "signal": 0,
       "seen": "2026-11-24"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Three LLM inflection points in twelve months",
+      "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
+      "at": "2026-11-24",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "GPT 6.2 Astra Solves a Historical Mystery",
+      "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
+      "at": "2026-11-24",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-charts 0.2a1",
+      "url": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
+      "at": "2026-11-24",
+      "signal": 0,
+      "seen": "2026-12-02"
     },
     {
       "source": "rss/simonwillison.net",
@@ -114,11 +386,27 @@
       "seen": "2026-11-24"
     },
     {
+      "source": "rss/simonwillison.net",
+      "title": "llm-glm 0.1",
+      "url": "https://simonwillison.net/2026/Nov/23/llm-glm/",
+      "at": "2026-11-23",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette 1.0a44",
+      "url": "https://simonwillison.net/2026/Nov/23/datasette/",
+      "at": "2026-11-23",
+      "signal": 0,
+      "seen": "2026-12-02"
+    },
+    {
       "source": "hn/Claude AI",
       "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
       "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
       "at": "2026-11-22",
-      "signal": 259,
+      "signal": 264,
       "seen": "2026-11-24"
     },
     {
@@ -352,294 +640,6 @@
       "at": "2026-11-15",
       "signal": 0,
       "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-apps 0.4a0",
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-apps/",
-      "at": "2026-11-15",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-agent 0.6a0",
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-agent/",
-      "at": "2026-11-15",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Anthropic upgrades Claude Code Projects to run parallel AI workers",
-      "url": "https://claude.com/resources/articles/projects-redesigned",
-      "at": "2026-11-14",
-      "signal": 101,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Claude asked to renumber pages deletes professor's syllabus, year of notes",
-      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/rogue-claude-ai-tasked-with-renumbering-pages-accidentally-deletes-law-professors-entire-syllabus-one-year-of-lecture-notes-youre-right-to-be-angry-i-deleted-your-files-through-my-own-carelessness-humbled-agent-admits",
-      "at": "2026-11-14",
-      "signal": 51,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-llm 0.1a11",
-      "url": "https://simonwillison.net/2026/Nov/14/datasette-llm/",
-      "at": "2026-11-14",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-vega 0.7",
-      "url": "https://simonwillison.net/2026/Nov/14/datasette-vega/",
-      "at": "2026-11-14",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Elevated errors on claude.ai, Claude Code, and platform.claude.com",
-      "url": "https://status.claude.com/incidents/nn11wk485zfn",
-      "at": "2026-11-13",
-      "signal": 494,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "hn/NotebookLM",
-      "title": "AI unlocks Gödel's notebooks, said to contain hundreds of proved theorems",
-      "url": "https://www.theguardian.com/science/2026/nov/13/kurt-godel-notebooks-ai-helps-unlock-hidden-discoveries-man-who-transformed-maths",
-      "at": "2026-11-13",
-      "signal": 446,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Show HN: Carton Clock – A working pendulum clock made from empty drink cartons",
-      "url": "https://www.niklasroy.com/carton-clock/",
-      "at": "2026-11-13",
-      "signal": 88,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-cluster-map 0.19",
-      "url": "https://simonwillison.net/2026/Nov/13/datasette-cluster-map/",
-      "at": "2026-11-13",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-leaflet 0.3",
-      "url": "https://simonwillison.net/2026/Nov/13/datasette-leaflet/",
-      "at": "2026-11-13",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "llm-gemini 0.37",
-      "url": "https://simonwillison.net/2026/Nov/12/llm-gemini/",
-      "at": "2026-11-12",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Gemini Decisions API",
-      "url": "https://simonwillison.net/2026/Nov/11/gemini-decisions-api/",
-      "at": "2026-11-11",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "aws-emulator",
-      "url": "https://simonwillison.net/2026/Nov/11/aws-emulator/",
-      "at": "2026-11-11",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Browse tools.simonwillison.net by tag",
-      "url": "https://simonwillison.net/2026/Nov/11/tools-tags/",
-      "at": "2026-11-11",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "llm 0.37.2",
-      "url": "https://simonwillison.net/2026/Nov/11/llm/",
-      "at": "2026-11-11",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Anthropic's IPO roadshow video",
-      "url": "https://simonwillison.net/2026/Nov/11/anthropic-ipo-roadshow/",
-      "at": "2026-11-11",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Saltline: First-person shooter built by Fable 5.2",
-      "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
-      "at": "2026-11-10",
-      "signal": 73,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "hn/AI productivity",
-      "title": "AI Users have workdays up to 90 min longer than non-users",
-      "url": "https://www.activtrak.com/news/productivity-lab-ai-users-longer-workdays/",
-      "at": "2026-11-10",
-      "signal": 67,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
-      "url": "https://simonwillison.net/2026/Nov/10/muse-ember/",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Quoting Prompting Claude Fable 5.2",
-      "url": "https://simonwillison.net/2026/Nov/10/prompting-claude-fable-52/",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Yonkers Rises",
-      "url": "https://simonwillison.net/2026/Nov/10/yonkers-rises/",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Anthropic targets $1.4 trillion IPO",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030703/anthropic-ipo-1-4-trillion",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Adobe is going all in on agentic AI",
-      "url": "https://www.theverge.com/tech/1030593/adobe-max-ai-agents-mcp-firefly-assistant-updates",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Photoshop, Lightroom, and Premiere are making it easier to remove things",
-      "url": "https://www.theverge.com/tech/1030653/adobe-max-2026-photoshop-premiere-removal-updates",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Hands-on with Ring’s new AI drone camera for your home",
-      "url": "https://www.theverge.com/tech/1030601/ring-drone-cam-hands-on-price-release-date-ai-pilot",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "What could China get from Jensen Huang?",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1030328/what-could-china-get-from-jensen-huang",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "The global pledge to use AI for climate good is a cruel joke",
-      "url": "https://www.theverge.com/science/1030252/ai-data-center-climate-pledge-united-nations-cop31",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "llm-gemini 0.36",
-      "url": "https://simonwillison.net/2026/Nov/10/llm-gemini/",
-      "at": "2026-11-10",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Claude Fable 5.2 scores 65 on Artificial Analysis, highest so far",
-      "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
-      "at": "2026-11-09",
-      "signal": 380,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "llm-anthropic 0.31",
-      "url": "https://simonwillison.net/2026/Nov/9/llm-anthropic/",
-      "at": "2026-11-09",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Locating the source of a mysterious beep with Claude",
-      "url": "https://simonwillison.net/2026/Nov/9/mysterious-beeps/",
-      "at": "2026-11-09",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "The Web Is More Than Enough, by Paul Ford",
-      "url": "https://simonwillison.net/2026/Nov/9/hn-50421091/",
-      "at": "2026-11-09",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Hide your slop PR descriptions behind <details><summary>",
-      "url": "https://simonwillison.net/2026/Nov/9/details-summary/",
-      "at": "2026-11-09",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "David Ellison says AI could be the ‘biggest creative unlock in modern history’",
-      "url": "https://www.theverge.com/entertainment/1030510/paramount-skydance-david-ellison-ai",
-      "at": "2026-11-09",
-      "signal": 0,
-      "seen": "2026-11-10"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Here’s what Trump said he knew about Jensen Huang",
-      "url": "https://www.theverge.com/tech/1030446/trump-jensen-huang-press-conference",
-      "at": "2026-11-09",
-      "signal": 0,
-      "seen": "2026-11-10"
     }
   ]
 }
