@@ -2009,9 +2009,12 @@
         "accounts/leverageai/queue/post124-google-search-expense-tracking/slide05.png"
       ],
       "caption": "You spend hours copying receipts into spreadsheets. That stops now. Google Search added Personal Intelligence on November 23, 2026. It reads your financial data directly.\n\nGo to your Search Personalization settings webpage. Toggle the feature on. It currently pulls data from Google Wallet. You keep full control and can disconnect it anytime. It identifies spending habits and optimizes credit card rewards.\n\nSave this slide for your next admin block. Follow @leverageai.daily — one AI workflow a day for people who run their own business.\n\n#solopreneur #freelancetools #businessexpenses #aitools #productivitytips #smallbusinessowner #googleworkspace #adminworkflow #financialtracking #solobiz",
-      "status": "queued",
+      "status": "published",
       "format": "reel",
-      "video": "accounts/leverageai/queue/post124-google-search-expense-tracking/reel.mp4"
+      "video": "accounts/leverageai/queue/post124-google-search-expense-tracking/reel.mp4",
+      "published_media_id": "18054399242818024",
+      "published_on": "2026-12-03",
+      "threads_posted": true
     },
     {
       "id": "post125-move-ai-history-gemini",
