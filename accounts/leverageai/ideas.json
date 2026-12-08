@@ -1,12 +1,236 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-08",
   "items": [
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Nothing’s Ear Note is a meeting recorder in a nice pair of headphones",
+      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
+      "at": "2026-12-08",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "The Verge’s 2026 in review",
+      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
+      "at": "2026-12-08",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "New York Times sues SpaceX over Grok copyright infringement",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "at": "2026-12-08",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "at": "2026-12-07",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "at": "2026-12-07",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-llm 0.3a0",
+      "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "at": "2026-12-07",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "at": "2026-12-07",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Google’s Nano Banana 3 AI image generator can match your custom style",
+      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
+      "at": "2026-12-07",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "at": "2026-12-07",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "at": "2026-12-06",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "at": "2026-12-06",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "YouTube is demonetizing AI music",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "at": "2026-12-06",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "at": "2026-12-05",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-llm 0.2a0",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "at": "2026-12-05",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "at": "2026-12-05",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Lawrence Lessig",
+      "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "at": "2026-12-05",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "at": "2026-12-05",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "at": "2026-12-05",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+      "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "at": "2026-12-04",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "at": "2026-12-04",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "November sponsors-only newsletter",
+      "url": "https://simonwillison.net/2026/Dec/4/november/",
+      "at": "2026-12-04",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Welcome to the age of AI paranoia",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "at": "2026-12-04",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "hn/Claude AI",
+      "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+      "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+      "at": "2026-12-03",
+      "signal": 48,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "at": "2026-12-03",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-graphql 3.1a0",
+      "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "at": "2026-12-03",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Matthew Prince",
+      "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "at": "2026-12-03",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Datasette Charts: Datasette Advent Day 2",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "at": "2026-12-02",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette 1.0a47",
+      "url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "at": "2026-12-02",
+      "signal": 0,
+      "seen": "2026-12-08"
+    },
     {
       "source": "hn/Claude AI",
       "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
       "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
       "at": "2026-12-01",
-      "signal": 332,
+      "signal": 464,
       "seen": "2026-12-02"
     },
     {
@@ -243,10 +467,18 @@
     },
     {
       "source": "hn/Claude AI",
+      "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+      "url": "https://news.ycombinator.com/item?id=50634426",
+      "at": "2026-11-24",
+      "signal": 112,
+      "seen": "2026-12-08"
+    },
+    {
+      "source": "hn/Claude AI",
       "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
       "url": "https://news.ycombinator.com/item?id=50633601",
       "at": "2026-11-24",
-      "signal": 41,
+      "signal": 43,
       "seen": "2026-12-02"
     },
     {
@@ -408,238 +640,6 @@
       "at": "2026-11-22",
       "signal": 264,
       "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Select Styling Specimens",
-      "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-      "at": "2026-11-22",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Muru",
-      "url": "https://simonwillison.net/2026/Nov/21/muru/",
-      "at": "2026-11-21",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Quoting Ravi Vakil",
-      "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-      "at": "2026-11-20",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Quoting Levent Alpöge",
-      "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-      "at": "2026-11-20",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "llm-gemini 0.38.1",
-      "url": "https://simonwillison.net/2026/Nov/20/llm-gemini/",
-      "at": "2026-11-20",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Token fraud is here and it’s BAD (YouTube)",
-      "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-      "at": "2026-11-20",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "PostgreSQL 19 Released",
-      "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-      "at": "2026-11-19",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "llm-gemini 0.38",
-      "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-      "at": "2026-11-18",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-arrows 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-      "at": "2026-11-18",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Quoting Daniel Stenberg",
-      "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-      "at": "2026-11-18",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "The PSF end-of-year fundraiser",
-      "url": "https://simonwillison.net/2026/Nov/18/psf-end-of-year-fundraiser/",
-      "at": "2026-11-18",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Quoting Go Proverbs",
-      "url": "https://simonwillison.net/2026/Nov/17/go-proverbs/",
-      "at": "2026-11-17",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Sam Altman says he wants everyone ‘to have a lot of RAM’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034787/sam-altman-ram-shortage-semafor",
-      "at": "2026-11-17",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back",
-      "url": "https://www.theverge.com/tech/1034501/nvidia-board-jensen-huang-not-bringing-back",
-      "at": "2026-11-17",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "External sandboxes for coding agents",
-      "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-      "at": "2026-11-17",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-      "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-      "at": "2026-11-17",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-      "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-      "at": "2026-11-17",
-      "signal": 0,
-      "seen": "2026-11-24"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "llm 0.37.3",
-      "url": "https://simonwillison.net/2026/Nov/16/llm/",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Tech leaders are convinced that Jensen Huang’s exit was a plot against him",
-      "url": "https://www.theverge.com/tech/1035027/tech-leaders-nvidia-jensen-huang-theories",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "California sues OpenAI over rogue AI hacking incidents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034815/california-openai-hugging-face-lawsuit",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Big Nuclear isn’t worried about the Democrats stopping data centers",
-      "url": "https://www.theverge.com/science/1034694/nuclear-energy-constellation-earnings-data-centers-democrats",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "US data centers now burn more electricity than a midsized country",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1034668/data-centers-electricity-climate-pollution-study-harvard",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Apple is testing daily usage limits for more complex Siri AI interactions",
-      "url": "https://www.theverge.com/tech/1034581/apple-intelligence-siri-ai-daily-usage-limits-icloud-subscription",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "OpenAI wants to stop deepfakes from overwhelming child abuse tiplines",
-      "url": "https://www.theverge.com/policy/1034527/openai-csam-classifier",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Audible is trying to make it easier to find audiobooks you’ll actually like",
-      "url": "https://www.theverge.com/tech/1034083/audible-audio-discovery-ai-feature-availability",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Google Maps can now create trip itineraries for you",
-      "url": "https://www.theverge.com/tech/1034110/google-ask-maps-ai-trip-planning",
-      "at": "2026-11-16",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-maplibre 0.1a0",
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
-      "at": "2026-11-15",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette 1.0a43",
-      "url": "https://simonwillison.net/2026/Nov/15/datasette/",
-      "at": "2026-11-15",
-      "signal": 0,
-      "seen": "2026-11-17"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette 0.65.6",
-      "url": "https://simonwillison.net/2026/Nov/15/datasette-2/",
-      "at": "2026-11-15",
-      "signal": 0,
-      "seen": "2026-11-17"
     }
   ]
 }
