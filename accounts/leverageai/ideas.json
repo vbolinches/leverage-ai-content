@@ -1,6 +1,206 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "items": [
+    {
+      "source": "hn/NotebookLM",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "at": "2026-12-29",
+      "signal": 333,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "at": "2026-12-29",
+      "signal": 256,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "at": "2026-12-29",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "at": "2026-12-29",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "at": "2026-12-28",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "at": "2026-12-28",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "at": "2026-12-27",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "at": "2026-12-27",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "at": "2026-12-27",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "hn/Claude AI",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "at": "2026-12-26",
+      "signal": 91,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "hn/NotebookLM",
+      "title": "Show HN: Last Page",
+      "url": "https://last-page-game.vercel.app",
+      "at": "2026-12-26",
+      "signal": 41,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "at": "2026-12-26",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "at": "2026-12-25",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "at": "2026-12-25",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-sparklines 0.1",
+      "url": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "at": "2026-12-25",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "at": "2026-12-25",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "at": "2026-12-24",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "at": "2026-12-24",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "hn/NotebookLM",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "at": "2026-12-23",
+      "signal": 606,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "hn/AI productivity",
+      "title": "Ask HN: How are you staying sane with Agentic coding?",
+      "url": "https://news.ycombinator.com/item?id=51028081",
+      "at": "2026-12-23",
+      "signal": 44,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "at": "2026-12-23",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "Quoting Boris Cherny",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "at": "2026-12-23",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "at": "2026-12-23",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "at": "2026-12-23",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "hn/Claude AI",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "at": "2026-12-22",
+      "signal": 1777,
+      "seen": "2026-12-29"
+    },
     {
       "source": "rss/www.theverge.com",
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
@@ -18,11 +218,51 @@
       "seen": "2026-12-22"
     },
     {
+      "source": "rss/simonwillison.net",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "at": "2026-12-22",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "datasette-export-database 0.3a3",
+      "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "at": "2026-12-22",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "llm-anthropic 0.32",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "at": "2026-12-22",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
+      "title": "asgi-gzip 0.4",
+      "url": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "at": "2026-12-22",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/www.theverge.com",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "at": "2026-12-22",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
       "source": "hn/Claude AI",
       "title": "\"I can't give you that tokenizer\"",
       "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
       "at": "2026-12-21",
-      "signal": 2379,
+      "signal": 2932,
       "seen": "2026-12-22"
     },
     {
@@ -30,7 +270,7 @@
       "title": "Anthropic to block Claude from being used to pretrain new AI models",
       "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
       "at": "2026-12-21",
-      "signal": 566,
+      "signal": 569,
       "seen": "2026-12-22"
     },
     {
@@ -115,6 +355,14 @@
     },
     {
       "source": "rss/simonwillison.net",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "url": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "at": "2026-12-21",
+      "signal": 0,
+      "seen": "2026-12-29"
+    },
+    {
+      "source": "rss/simonwillison.net",
       "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
       "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
       "at": "2026-12-20",
@@ -134,7 +382,7 @@
       "title": "Cancel Claude and Keep AI Research Open",
       "url": "https://dumpclaude.com/",
       "at": "2026-12-19",
-      "signal": 289,
+      "signal": 290,
       "seen": "2026-12-22"
     },
     {
@@ -286,7 +534,7 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "at": "2026-12-15",
-      "signal": 683,
+      "signal": 689,
       "seen": "2026-12-16"
     },
     {
@@ -391,254 +639,6 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
       "at": "2026-12-15",
       "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "at": "2026-12-15",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-      "at": "2026-12-14",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Quoting Sarah Drasner",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "at": "2026-12-14",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "sqlite-utils 4.4",
-      "url": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
-      "at": "2026-12-14",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/NotebookLM",
-      "title": "Qualcomm builds its next flagship phone chip like a laptop processor",
-      "url": "https://www.notebookcheck.net/Exclusive-Qualcomm-builds-its-next-flagship-phone-chip-like-a-laptop-processor-and-that-is-concerning.1475714.0.html",
-      "at": "2026-12-13",
-      "signal": 103,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Ask HN: Has anyone written a complex software system with Claude?",
-      "url": "https://news.ycombinator.com/item?id=50876719",
-      "at": "2026-12-13",
-      "signal": 47,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
-      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
-      "at": "2026-12-13",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "at": "2026-12-13",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-      "at": "2026-12-12",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-auth-atproto 0.1",
-      "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-      "at": "2026-12-12",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "at": "2026-12-11",
-      "signal": 529,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "at": "2026-12-11",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "GPT-6.3 Astra",
-      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-      "at": "2026-12-11",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-graphql 3.2a0",
-      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-      "at": "2026-12-11",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Unpatched critical vulnerabilities in orjson",
-      "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-      "at": "2026-12-11",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/www.theverge.com",
-      "title": "In 2026, AI entertainment was still too sloppy for its own good",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
-      "at": "2026-12-11",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/NotebookLM",
-      "title": "Art is best seen in person",
-      "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/",
-      "at": "2026-12-10",
-      "signal": 162,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Claude likes to silently change your contracts",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "at": "2026-12-10",
-      "signal": 97,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/AI productivity",
-      "title": "Ask HN: Where Is the AI Productivity?",
-      "url": "https://news.ycombinator.com/item?id=50835699",
-      "at": "2026-12-10",
-      "signal": 41,
-      "seen": "2026-12-22"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-      "at": "2026-12-10",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "sqlite-utils 4.3",
-      "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "at": "2026-12-10",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Quoting Claude Model 4",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "at": "2026-12-10",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "PSF Fundraiser campaign for 2026",
-      "url": "https://simonwillison.net/2026/Dec/10/donate/",
-      "at": "2026-12-10",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "at": "2026-12-09",
-      "signal": 463,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "The Last Boring Slide",
-      "url": "https://claude.ai/artifact/Cy2d8Vn63CnzCtonA1LSah",
-      "at": "2026-12-09",
-      "signal": 90,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "at": "2026-12-09",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "at": "2026-12-09",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette-llama-server 0.1a0",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "at": "2026-12-09",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "datasette 1.0a48",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette/",
-      "at": "2026-12-09",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "rss/simonwillison.net",
-      "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
-      "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
-      "at": "2026-12-09",
-      "signal": 0,
-      "seen": "2026-12-16"
-    },
-    {
-      "source": "hn/Claude AI",
-      "title": "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
-      "url": "https://github.com/riseandignite/minimail",
-      "at": "2026-12-08",
-      "signal": 58,
       "seen": "2026-12-16"
     }
   ]
